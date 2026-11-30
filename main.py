@@ -37,6 +37,5 @@ for products_link in product_page_links:
     product_info = parse_from_table(table, products_link)
     for box_info in product_info:
         box = create_box(box_info, products_link)
-        #if not boxes_db_table.contains(Box.code == box["code"]):
-            #boxes_db_table.insert(box)
-        boxes_db_table.insert(box)
+        if not boxes_db_table.contains(Box.code == box["code"]):
+            boxes_db_table.insert(box)
