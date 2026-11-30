@@ -9,7 +9,11 @@ from curl_cffi import requests
 def write_to_json(path, content):
     with open(path, "w", encoding="utf-8") as file:
         json.dump(content, file, indent=2)
-
+        
+def read_from_json(path):
+    with open(path, "r", encoding="utf-8") as file:
+        content = json.load(file)
+    return content
 
 def get_main_categories(base_url):
     response = requests.get(base_url, impersonate="chrome", timeout=60)
@@ -73,10 +77,23 @@ def parse_from_table(
 def create_box(box_info, page_link):
     box_code = box_info[0]
     box_size_mm = box_info[1]
-    size_inch = box_info[2]
-    box_delivery = box_info[3]
-    box_price = box_info[4]
-    box_packet_size = box_info[5]  
+    print(box_info)
+    for info in box_info[2:]:
+        if re.search(r"\d+-\d+ Days$", info):
+            box_delivery = info
+        elif re.search(r"\d+(?:\.\d+)? x \d+(?:\.\d+)? x \d+(?:\.\d+)?", info):
+            size_inch = info
+        elif re.search(r"\d+.\d+", info):
+            box_price = info
+        elif re.search(r"\d+", info):
+            box_packet_size = info
+        else:
+            continue           
+
+    # size_inch = box_info[2]
+    # box_delivery = box_info[3]
+    # box_price = box_info[4]
+    # box_packet_size = box_info[5]  
 
     box = {
         "code": box_code,
