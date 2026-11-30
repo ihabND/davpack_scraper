@@ -88,7 +88,7 @@ def create_box(box_info, page_link):
     for info in box_info[2:6]:
         if re.search(r"\d+-\d+ Days$", info):
             box_delivery = info
-        elif re.search(r"\d+(?:\.\d+)? x \d+(?:\.\d+)? x \d+(?:\.\d+)?", info):
+        elif re.search(r"\d{1,2}(?:\.\d+)? x \d{1,2}(?:\.\d+)? x \d{1,2}(?:\.\d+)?", info):
             size_inch = info
         elif re.search(r"\d+\.\d+", info):
             box_price = info

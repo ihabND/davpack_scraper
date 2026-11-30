@@ -4100,7 +4100,7 @@
             "code": "ARMM02",
             "size_mm": "445 x 445 x 440",
             "delivery": "1-3 Days",
-            "size_inch": "460 x 460 x 460",
+            "size_inch": null,
             "price": "3.37",
             "packet_size": "10",
             "price_range": {
@@ -5044,7 +5044,7 @@
             "code": "ARMM01",
             "size_mm": "595 x 445 x 440",
             "delivery": "1-3 Days",
-            "size_inch": "610 x 460 x 460",
+            "size_inch": null,
             "price": "4.20",
             "packet_size": "10",
             "price_range": {
@@ -5952,7 +5952,7 @@
             "code": "ATW15",
             "size_mm": "540 x 390 x 370",
             "delivery": null,
-            "size_inch": "570 x 420 x 440",
+            "size_inch": null,
             "price": "12.27",
             "packet_size": "5",
             "price_range": {
