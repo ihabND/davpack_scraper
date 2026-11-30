@@ -80,7 +80,6 @@ def create_box(box_info, page_link):
     box_size_mm = box_info[1]
     #print(box_info)
     
-    box_code = None
     box_delivery = None
     size_inch = None
     box_price = None
