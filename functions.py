@@ -75,25 +75,26 @@ def parse_from_table(
 
 
 def create_box(box_info, page_link):
+    box_info = list(box_info)
     box_code = box_info[0]
     box_size_mm = box_info[1]
-    print(box_info)
-    for info in box_info[2:]:
+    #print(box_info)
+    
+    box_code = None
+    box_delivery = None
+    size_inch = None
+    box_price = None
+    box_packet_size = None  
+    
+    for info in box_info[2:6]:
         if re.search(r"\d+-\d+ Days$", info):
             box_delivery = info
         elif re.search(r"\d+(?:\.\d+)? x \d+(?:\.\d+)? x \d+(?:\.\d+)?", info):
             size_inch = info
-        elif re.search(r"\d+.\d+", info):
+        elif re.search(r"\d+\.\d+", info):
             box_price = info
         elif re.search(r"\d+", info):
-            box_packet_size = info
-        else:
-            continue           
-
-    # size_inch = box_info[2]
-    # box_delivery = box_info[3]
-    # box_price = box_info[4]
-    # box_packet_size = box_info[5]  
+            box_packet_size = info       
 
     box = {
         "code": box_code,
