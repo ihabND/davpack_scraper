@@ -15,6 +15,10 @@ def read_from_json(path):
         content = json.load(file)
     return content
 
+def minimize_size_field(size_in_mm):
+    filtered = [digit for digit in size_in_mm if digit != " "]
+    return "".join(filtered)
+
 def get_main_categories(base_url):
     response = requests.get(base_url, impersonate="chrome", timeout=60)
     content = BeautifulSoup(response.text, "html.parser")
@@ -77,7 +81,8 @@ def parse_from_table(
 def create_box(box_info, page_link):
     box_info = list(box_info)
     box_code = box_info[0]
-    box_size_mm = box_info[1]
+    size_mm_filtered = minimize_size_field(box_info[1])
+    box_size_mm = size_mm_filtered
     #print(box_info)
     
     box_delivery = None
@@ -89,7 +94,8 @@ def create_box(box_info, page_link):
         if re.search(r"\d+-\d+ Days$", info):
             box_delivery = info
         elif re.search(r"\d{1,2}(?:\.\d+)? x \d{1,2}(?:\.\d+)? x \d{1,2}(?:\.\d+)?", info):
-            size_inch = info
+            size_inch_filtered = minimize_size_field(info)
+            size_inch = size_inch_filtered
         elif re.search(r"\d+\.\d+", info):
             box_price = info
         elif re.search(r"\d+", info):

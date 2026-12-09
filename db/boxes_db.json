@@ -2,7 +2,7 @@
     "boxes": {
         "1": {
             "code": "Ref",
-            "size_mm": "L x W x H (mm)",
+            "size_mm": "LxWxH(mm)",
             "delivery": null,
             "size_inch": null,
             "price": null,
@@ -16,9 +16,9 @@
         },
         "2": {
             "code": "AEB020",
-            "size_mm": "152 x 152 x 152",
+            "size_mm": "152x152x152",
             "delivery": null,
-            "size_inch": "6 x 6 x 6",
+            "size_inch": "6x6x6",
             "price": "0.18",
             "packet_size": "25",
             "price_range": {
@@ -30,9 +30,9 @@
         },
         "3": {
             "code": "AEB027",
-            "size_mm": "203 x 203 x 203",
+            "size_mm": "203x203x203",
             "delivery": null,
-            "size_inch": "8 x 8 x 8",
+            "size_inch": "8x8x8",
             "price": "0.26",
             "packet_size": "25",
             "price_range": {
@@ -44,9 +44,9 @@
         },
         "4": {
             "code": "AEB028",
-            "size_mm": "229 x 152 x 102",
+            "size_mm": "229x152x102",
             "delivery": null,
-            "size_inch": "9 x 6 x 4",
+            "size_inch": "9x6x4",
             "price": "0.14",
             "packet_size": "25",
             "price_range": {
@@ -58,9 +58,9 @@
         },
         "5": {
             "code": "AEB030",
-            "size_mm": "229 x 152 x 152",
+            "size_mm": "229x152x152",
             "delivery": null,
-            "size_inch": "9 x 6 x 6",
+            "size_inch": "9x6x6",
             "price": "0.30",
             "packet_size": "25",
             "price_range": {
@@ -72,9 +72,9 @@
         },
         "6": {
             "code": "AEB032",
-            "size_mm": "229 x 229 x 229",
+            "size_mm": "229x229x229",
             "delivery": null,
-            "size_inch": "9 x 9 x 9",
+            "size_inch": "9x9x9",
             "price": "0.32",
             "packet_size": "25",
             "price_range": {
@@ -86,9 +86,9 @@
         },
         "7": {
             "code": "AEB035",
-            "size_mm": "300 x 140 x 360",
+            "size_mm": "300x140x360",
             "delivery": null,
-            "size_inch": "12 x 5.6 x 14.4",
+            "size_inch": "12x5.6x14.4",
             "price": "0.55",
             "packet_size": "25",
             "price_range": {
@@ -100,9 +100,9 @@
         },
         "8": {
             "code": "AEB040",
-            "size_mm": "305 x 229 x 152",
+            "size_mm": "305x229x152",
             "delivery": null,
-            "size_inch": "12 x 9 x 6",
+            "size_inch": "12x9x6",
             "price": "0.26",
             "packet_size": "25",
             "price_range": {
@@ -114,9 +114,9 @@
         },
         "9": {
             "code": "AEB050P",
-            "size_mm": "305 x 229 x 229",
+            "size_mm": "305x229x229",
             "delivery": null,
-            "size_inch": "12 x 9 x 9",
+            "size_inch": "12x9x9",
             "price": "0.38",
             "packet_size": "25",
             "price_range": {
@@ -128,9 +128,9 @@
         },
         "10": {
             "code": "AEB060P",
-            "size_mm": "305 x 305 x 305",
+            "size_mm": "305x305x305",
             "delivery": null,
-            "size_inch": "12 x 12 x 12",
+            "size_inch": "12x12x12",
             "price": "0.44",
             "packet_size": "25",
             "price_range": {
@@ -142,9 +142,9 @@
         },
         "11": {
             "code": "AEB070",
-            "size_mm": "330 x 254 x 318",
+            "size_mm": "330x254x318",
             "delivery": null,
-            "size_inch": "13 x 10 x 12.5",
+            "size_inch": "13x10x12.5",
             "price": "0.41",
             "packet_size": "25",
             "price_range": {
@@ -156,9 +156,9 @@
         },
         "12": {
             "code": "AEB075",
-            "size_mm": "356 x 356 x 356",
+            "size_mm": "356x356x356",
             "delivery": null,
-            "size_inch": "14 x 14 x 14",
+            "size_inch": "14x14x14",
             "price": "0.71",
             "packet_size": "25",
             "price_range": {
@@ -170,9 +170,9 @@
         },
         "13": {
             "code": "AEB080",
-            "size_mm": "381 x 254 x 254",
+            "size_mm": "381x254x254",
             "delivery": null,
-            "size_inch": "15 x 10 x 10",
+            "size_inch": "15x10x10",
             "price": "0.40",
             "packet_size": "25",
             "price_range": {
@@ -184,9 +184,9 @@
         },
         "14": {
             "code": "AEB085",
-            "size_mm": "406 x 406 x 406",
+            "size_mm": "406x406x406",
             "delivery": null,
-            "size_inch": "16 x 16 x 16",
+            "size_inch": "16x16x16",
             "price": "0.89",
             "packet_size": "25",
             "price_range": {
@@ -198,9 +198,9 @@
         },
         "15": {
             "code": "AEB090",
-            "size_mm": "432 x 318 x 267",
+            "size_mm": "432x318x267",
             "delivery": null,
-            "size_inch": "17 x 12.5 x 10.5",
+            "size_inch": "17x12.5x10.5",
             "price": "0.69",
             "packet_size": "25",
             "price_range": {
@@ -212,9 +212,9 @@
         },
         "16": {
             "code": "AEB105",
-            "size_mm": "457 x 305 x 178",
+            "size_mm": "457x305x178",
             "delivery": null,
-            "size_inch": "18 x 12 x 7",
+            "size_inch": "18x12x7",
             "price": "0.56",
             "packet_size": "25",
             "price_range": {
@@ -226,9 +226,9 @@
         },
         "17": {
             "code": "AEB095",
-            "size_mm": "457 x 305 x 305",
+            "size_mm": "457x305x305",
             "delivery": null,
-            "size_inch": "18 x 12 x 12",
+            "size_inch": "18x12x12",
             "price": "0.63",
             "packet_size": "25",
             "price_range": {
@@ -240,9 +240,9 @@
         },
         "18": {
             "code": "AEB110P",
-            "size_mm": "457 x 457 x 457",
+            "size_mm": "457x457x457",
             "delivery": null,
-            "size_inch": "18.5 x 18.5 x 18.5",
+            "size_inch": "18.5x18.5x18.5",
             "price": "1.26",
             "packet_size": "20",
             "price_range": {
@@ -254,9 +254,9 @@
         },
         "19": {
             "code": "AEB120",
-            "size_mm": "508 x 508 x 508",
+            "size_mm": "508x508x508",
             "delivery": null,
-            "size_inch": "20.5 x 20.5 x 20.5",
+            "size_inch": "20.5x20.5x20.5",
             "price": "1.90",
             "packet_size": "20",
             "price_range": {
@@ -268,9 +268,9 @@
         },
         "20": {
             "code": "AEB100",
-            "size_mm": "610 x 457 x 457",
+            "size_mm": "610x457x457",
             "delivery": null,
-            "size_inch": "24.5 x 18.5 x 18.5",
+            "size_inch": "24.5x18.5x18.5",
             "price": "1.65",
             "packet_size": "20",
             "price_range": {
@@ -282,9 +282,9 @@
         },
         "21": {
             "code": "AEBD001",
-            "size_mm": "200 x 140 x 140",
+            "size_mm": "200x140x140",
             "delivery": null,
-            "size_inch": "7.9 x 5.5 x 5.5",
+            "size_inch": "7.9x5.5x5.5",
             "price": "0.42",
             "packet_size": "15",
             "price_range": {
@@ -296,9 +296,9 @@
         },
         "22": {
             "code": "AEBD002",
-            "size_mm": "200 x 200 x 200",
+            "size_mm": "200x200x200",
             "delivery": null,
-            "size_inch": "7.9 x 7.9 x 7.9",
+            "size_inch": "7.9x7.9x7.9",
             "price": "0.41",
             "packet_size": "15",
             "price_range": {
@@ -310,9 +310,9 @@
         },
         "23": {
             "code": "AEBD003",
-            "size_mm": "229 x 152 x 152",
+            "size_mm": "229x152x152",
             "delivery": null,
-            "size_inch": "9 x 6 x 6",
+            "size_inch": "9x6x6",
             "price": "0.40",
             "packet_size": "15",
             "price_range": {
@@ -324,9 +324,9 @@
         },
         "24": {
             "code": "AEBD004",
-            "size_mm": "254 x 203 x 152",
+            "size_mm": "254x203x152",
             "delivery": null,
-            "size_inch": "10 x 9 x 6",
+            "size_inch": "10x9x6",
             "price": "0.45",
             "packet_size": "15",
             "price_range": {
@@ -338,9 +338,9 @@
         },
         "25": {
             "code": "AEBD005",
-            "size_mm": "305 x 229 x 152",
+            "size_mm": "305x229x152",
             "delivery": null,
-            "size_inch": "12 x 9 x 6",
+            "size_inch": "12x9x6",
             "price": "0.46",
             "packet_size": "15",
             "price_range": {
@@ -352,9 +352,9 @@
         },
         "26": {
             "code": "AEBD006",
-            "size_mm": "305 x 229 x 229",
+            "size_mm": "305x229x229",
             "delivery": null,
-            "size_inch": "12 x 9 x 9",
+            "size_inch": "12x9x9",
             "price": "0.55",
             "packet_size": "15",
             "price_range": {
@@ -366,9 +366,9 @@
         },
         "27": {
             "code": "AEBD010",
-            "size_mm": "305 x 305 x 305",
+            "size_mm": "305x305x305",
             "delivery": null,
-            "size_inch": "12 x 12 x 12",
+            "size_inch": "12x12x12",
             "price": "0.83",
             "packet_size": "15",
             "price_range": {
@@ -380,9 +380,9 @@
         },
         "28": {
             "code": "AEBD020",
-            "size_mm": "356 x 356 x 356",
+            "size_mm": "356x356x356",
             "delivery": null,
-            "size_inch": "14 x 14 x 14",
+            "size_inch": "14x14x14",
             "price": "1.10",
             "packet_size": "15",
             "price_range": {
@@ -394,9 +394,9 @@
         },
         "29": {
             "code": "AEBD028",
-            "size_mm": "406 x 305 x 215",
+            "size_mm": "406x305x215",
             "delivery": null,
-            "size_inch": "16 x 12 x 8.5",
+            "size_inch": "16x12x8.5",
             "price": "1.05",
             "packet_size": "15",
             "price_range": {
@@ -408,9 +408,9 @@
         },
         "30": {
             "code": "AEBD030",
-            "size_mm": "406 x 406 x 406",
+            "size_mm": "406x406x406",
             "delivery": null,
-            "size_inch": "16 x 16 x 16",
+            "size_inch": "16x16x16",
             "price": "1.43",
             "packet_size": "15",
             "price_range": {
@@ -422,9 +422,9 @@
         },
         "31": {
             "code": "AEBD040",
-            "size_mm": "457 x 305 x 305",
+            "size_mm": "457x305x305",
             "delivery": null,
-            "size_inch": "18 x 12 x 12",
+            "size_inch": "18x12x12",
             "price": "1.06",
             "packet_size": "15",
             "price_range": {
@@ -436,9 +436,9 @@
         },
         "32": {
             "code": "AEBD050",
-            "size_mm": "457 x 457 x 457",
+            "size_mm": "457x457x457",
             "delivery": null,
-            "size_inch": "18 x 18 x 18",
+            "size_inch": "18x18x18",
             "price": "1.65",
             "packet_size": "15",
             "price_range": {
@@ -450,9 +450,9 @@
         },
         "33": {
             "code": "ASW00",
-            "size_mm": "102 x 102 x 102",
+            "size_mm": "102x102x102",
             "delivery": "1-3 Days",
-            "size_inch": "4 x 4 x 4",
+            "size_inch": "4x4x4",
             "price": "0.30",
             "packet_size": "25",
             "price_range": {
@@ -466,9 +466,9 @@
         },
         "34": {
             "code": "ASW01",
-            "size_mm": "127 x 127 x 127",
+            "size_mm": "127x127x127",
             "delivery": "1-3 Days",
-            "size_inch": "5 x 5 x 5",
+            "size_inch": "5x5x5",
             "price": "0.41",
             "packet_size": "25",
             "price_range": {
@@ -482,9 +482,9 @@
         },
         "35": {
             "code": "ASW02",
-            "size_mm": "140 x 140 x 76",
+            "size_mm": "140x140x76",
             "delivery": "1-3 Days",
-            "size_inch": "5.5 x 5.5 x 3",
+            "size_inch": "5.5x5.5x3",
             "price": "0.54",
             "packet_size": "25",
             "price_range": {
@@ -498,9 +498,9 @@
         },
         "36": {
             "code": "ASW47",
-            "size_mm": "152 x 127 x 102",
+            "size_mm": "152x127x102",
             "delivery": "1-3 Days",
-            "size_inch": "6 x 5 x 4",
+            "size_inch": "6x5x4",
             "price": "0.29",
             "packet_size": "25",
             "price_range": {
@@ -514,9 +514,9 @@
         },
         "37": {
             "code": "ASW03",
-            "size_mm": "152 x 152 x 152",
+            "size_mm": "152x152x152",
             "delivery": "1-3 Days",
-            "size_inch": "6 x 6 x 6",
+            "size_inch": "6x6x6",
             "price": "0.43",
             "packet_size": "25",
             "price_range": {
@@ -530,9 +530,9 @@
         },
         "38": {
             "code": "ASW04",
-            "size_mm": "178 x 140 x 76",
+            "size_mm": "178x140x76",
             "delivery": "1-3 Days",
-            "size_inch": "7 x 5.5 x 3",
+            "size_inch": "7x5.5x3",
             "price": "0.46",
             "packet_size": "25",
             "price_range": {
@@ -546,9 +546,9 @@
         },
         "39": {
             "code": "ASW30",
-            "size_mm": "178 x 178 x 178",
+            "size_mm": "178x178x178",
             "delivery": "1-3 Days",
-            "size_inch": "7 x 7 x 7",
+            "size_inch": "7x7x7",
             "price": "0.70",
             "packet_size": "25",
             "price_range": {
@@ -562,9 +562,9 @@
         },
         "40": {
             "code": "ASW05",
-            "size_mm": "180 x 130 x 100",
+            "size_mm": "180x130x100",
             "delivery": "1-3 Days",
-            "size_inch": "7.1 x 5.1 x 3.9",
+            "size_inch": "7.1x5.1x3.9",
             "price": "0.53",
             "packet_size": "25",
             "price_range": {
@@ -578,9 +578,9 @@
         },
         "41": {
             "code": "ASW46",
-            "size_mm": "180 x 130 x 120",
+            "size_mm": "180x130x120",
             "delivery": "1-3 Days",
-            "size_inch": "7.1 x 5.1 x 4.7",
+            "size_inch": "7.1x5.1x4.7",
             "price": "0.57",
             "packet_size": "25",
             "price_range": {
@@ -594,9 +594,9 @@
         },
         "42": {
             "code": "ASW123",
-            "size_mm": "200 x 100 x 100",
+            "size_mm": "200x100x100",
             "delivery": "1-3 Days",
-            "size_inch": "7.9 x 3.9 x 3.9",
+            "size_inch": "7.9x3.9x3.9",
             "price": "0.44",
             "packet_size": "25",
             "price_range": {
@@ -610,9 +610,9 @@
         },
         "43": {
             "code": "ASW92",
-            "size_mm": "200 x 140 x 140",
+            "size_mm": "200x140x140",
             "delivery": "1-3 Days",
-            "size_inch": "7.9 x 5.5 x 5.5",
+            "size_inch": "7.9x5.5x5.5",
             "price": "0.35",
             "packet_size": "25",
             "price_range": {
@@ -626,9 +626,9 @@
         },
         "44": {
             "code": "ASW158",
-            "size_mm": "200 x 190 x 165",
+            "size_mm": "200x190x165",
             "delivery": "4-7 Days",
-            "size_inch": "7.9 x 7.5 x 6.5",
+            "size_inch": "7.9x7.5x6.5",
             "price": "0.45",
             "packet_size": "25",
             "price_range": {
@@ -642,9 +642,9 @@
         },
         "45": {
             "code": "ASW94",
-            "size_mm": "200 x 200 x 110",
+            "size_mm": "200x200x110",
             "delivery": "1-3 Days",
-            "size_inch": "7.9 x 7.9 x 4.3",
+            "size_inch": "7.9x7.9x4.3",
             "price": "0.56",
             "packet_size": "25",
             "price_range": {
@@ -658,9 +658,9 @@
         },
         "46": {
             "code": "ASW48",
-            "size_mm": "203 x 152 x 102",
+            "size_mm": "203x152x102",
             "delivery": "1-3 Days",
-            "size_inch": "8 x 6 x 4",
+            "size_inch": "8x6x4",
             "price": "0.64",
             "packet_size": "25",
             "price_range": {
@@ -674,9 +674,9 @@
         },
         "47": {
             "code": "ASW49",
-            "size_mm": "203 x 153 x 152",
+            "size_mm": "203x153x152",
             "delivery": "1-3 Days",
-            "size_inch": "8 x 6 x 6",
+            "size_inch": "8x6x6",
             "price": "0.43",
             "packet_size": "25",
             "price_range": {
@@ -690,9 +690,9 @@
         },
         "48": {
             "code": "ASW45",
-            "size_mm": "203 x 203 x 203",
+            "size_mm": "203x203x203",
             "delivery": "1-3 Days",
-            "size_inch": "8 x 8 x 8",
+            "size_inch": "8x8x8",
             "price": "0.53",
             "packet_size": "25",
             "price_range": {
@@ -706,9 +706,9 @@
         },
         "49": {
             "code": "ASW159",
-            "size_mm": "215 x 150 x 55",
+            "size_mm": "215x150x55",
             "delivery": "1-3 Days",
-            "size_inch": "8.5 x 5.9 x 2.2",
+            "size_inch": "8.5x5.9x2.2",
             "price": "0.66",
             "packet_size": "25",
             "price_range": {
@@ -722,9 +722,9 @@
         },
         "50": {
             "code": "ASW160",
-            "size_mm": "215 x 150 x 105",
+            "size_mm": "215x150x105",
             "delivery": "1-3 Days",
-            "size_inch": "8.5 x 5.9 x 4.1",
+            "size_inch": "8.5x5.9x4.1",
             "price": "0.65",
             "packet_size": "25",
             "price_range": {
@@ -738,9 +738,9 @@
         },
         "51": {
             "code": "ASW337B",
-            "size_mm": "215 x 180 x 105",
+            "size_mm": "215x180x105",
             "delivery": "1-3 Days",
-            "size_inch": "8.6 x 7.2 x 4.2",
+            "size_inch": "8.6x7.2x4.2",
             "price": "0.66",
             "packet_size": "25",
             "price_range": {
@@ -754,9 +754,9 @@
         },
         "52": {
             "code": "ASW31",
-            "size_mm": "229 x 152 x 152",
+            "size_mm": "229x152x152",
             "delivery": "1-3 Days",
-            "size_inch": "9 x 6 x 6",
+            "size_inch": "9x6x6",
             "price": "0.42",
             "packet_size": "25",
             "price_range": {
@@ -770,9 +770,9 @@
         },
         "53": {
             "code": "ASW163",
-            "size_mm": "229 x 165 x 140",
+            "size_mm": "229x165x140",
             "delivery": "1-3 Days",
-            "size_inch": "9 x 6.5 x 5.5",
+            "size_inch": "9x6.5x5.5",
             "price": "0.60",
             "packet_size": "25",
             "price_range": {
@@ -786,9 +786,9 @@
         },
         "54": {
             "code": "ASW07",
-            "size_mm": "229 x 229 x 127",
+            "size_mm": "229x229x127",
             "delivery": "1-3 Days",
-            "size_inch": "9 x 9 x 5",
+            "size_inch": "9x9x5",
             "price": "0.62",
             "packet_size": "25",
             "price_range": {
@@ -802,9 +802,9 @@
         },
         "55": {
             "code": "ASW143",
-            "size_mm": "229 x 229 x 140",
+            "size_mm": "229x229x140",
             "delivery": "4-7 Days",
-            "size_inch": "9 x 9 x 5.5",
+            "size_inch": "9x9x5.5",
             "price": "0.71",
             "packet_size": "25",
             "price_range": {
@@ -818,9 +818,9 @@
         },
         "56": {
             "code": "ASW164",
-            "size_mm": "230 x 190 x 120",
+            "size_mm": "230x190x120",
             "delivery": "1-3 Days",
-            "size_inch": "9.1 x 7.5 x 4.7",
+            "size_inch": "9.1x7.5x4.7",
             "price": "0.66",
             "packet_size": "25",
             "price_range": {
@@ -834,9 +834,9 @@
         },
         "57": {
             "code": "ASW165",
-            "size_mm": "230 x 190 x 160",
+            "size_mm": "230x190x160",
             "delivery": "1-3 Days",
-            "size_inch": "9.1 x 7.5 x 6.3",
+            "size_inch": "9.1x7.5x6.3",
             "price": "0.74",
             "packet_size": "25",
             "price_range": {
@@ -850,9 +850,9 @@
         },
         "58": {
             "code": "ASW124",
-            "size_mm": "250 x 100 x 100",
+            "size_mm": "250x100x100",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 3.9 x 3.9",
+            "size_inch": "9.8x3.9x3.9",
             "price": "0.57",
             "packet_size": "25",
             "price_range": {
@@ -866,9 +866,9 @@
         },
         "59": {
             "code": "ASB251",
-            "size_mm": "250 x 150 x 100",
+            "size_mm": "250x150x100",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 6 x 4",
+            "size_inch": "10x6x4",
             "price": "0.47",
             "packet_size": "25",
             "price_range": {
@@ -882,9 +882,9 @@
         },
         "60": {
             "code": "ASW126",
-            "size_mm": "250 x 150 x 150",
+            "size_mm": "250x150x150",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 5.9 x 5.9",
+            "size_inch": "9.8x5.9x5.9",
             "price": "0.60",
             "packet_size": "25",
             "price_range": {
@@ -898,9 +898,9 @@
         },
         "61": {
             "code": "ASW285B",
-            "size_mm": "250 x 150 x 300",
+            "size_mm": "250x150x300",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 5.9 x 11.8",
+            "size_inch": "9.8x5.9x11.8",
             "price": "0.83",
             "packet_size": "25",
             "price_range": {
@@ -914,9 +914,9 @@
         },
         "62": {
             "code": "ASW96",
-            "size_mm": "250 x 250 x 190",
+            "size_mm": "250x250x190",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 9.8 x 7.5",
+            "size_inch": "9.8x9.8x7.5",
             "price": "0.77",
             "packet_size": "25",
             "price_range": {
@@ -930,9 +930,9 @@
         },
         "63": {
             "code": "ASW09",
-            "size_mm": "254 x 203 x 203",
+            "size_mm": "254x203x203",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 8 x 8",
+            "size_inch": "10x8x8",
             "price": "0.51",
             "packet_size": "25",
             "price_range": {
@@ -946,9 +946,9 @@
         },
         "64": {
             "code": "ASW95",
-            "size_mm": "254 x 216 x 152",
+            "size_mm": "254x216x152",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 8.5 x 6",
+            "size_inch": "10x8.5x6",
             "price": "0.58",
             "packet_size": "25",
             "price_range": {
@@ -962,9 +962,9 @@
         },
         "65": {
             "code": "ASW50",
-            "size_mm": "254 x 254 x 102",
+            "size_mm": "254x254x102",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 10 x 4",
+            "size_inch": "10x10x4",
             "price": "0.68",
             "packet_size": "25",
             "price_range": {
@@ -978,9 +978,9 @@
         },
         "66": {
             "code": "ASW10",
-            "size_mm": "254 x 254 x 254",
+            "size_mm": "254x254x254",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 10 x 10",
+            "size_inch": "10x10x10",
             "price": "0.86",
             "packet_size": "25",
             "price_range": {
@@ -994,9 +994,9 @@
         },
         "67": {
             "code": "ASW167",
-            "size_mm": "260 x 200 x 180",
+            "size_mm": "260x200x180",
             "delivery": "1-3 Days",
-            "size_inch": "10.2 x 7.9 x 7.1",
+            "size_inch": "10.2x7.9x7.1",
             "price": "0.74",
             "packet_size": "25",
             "price_range": {
@@ -1010,9 +1010,9 @@
         },
         "68": {
             "code": "ASW97",
-            "size_mm": "270 x 130 x 145",
+            "size_mm": "270x130x145",
             "delivery": "1-3 Days",
-            "size_inch": "10.6 x 5.1 x 5.7",
+            "size_inch": "10.6x5.1x5.7",
             "price": "0.45",
             "packet_size": "25",
             "price_range": {
@@ -1026,9 +1026,9 @@
         },
         "69": {
             "code": "ASW191",
-            "size_mm": "270 x 180 x 345",
+            "size_mm": "270x180x345",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.7 x 11.8",
+            "size_inch": "12.2x8.7x11.8",
             "price": "0.77",
             "packet_size": "25",
             "price_range": {
@@ -1042,9 +1042,9 @@
         },
         "70": {
             "code": "ASW99",
-            "size_mm": "270 x 190 x 120",
+            "size_mm": "270x190x120",
             "delivery": "1-3 Days",
-            "size_inch": "10.6 x 7.5 x 4.7",
+            "size_inch": "10.6x7.5x4.7",
             "price": "0.57",
             "packet_size": "25",
             "price_range": {
@@ -1058,9 +1058,9 @@
         },
         "71": {
             "code": "ASW100",
-            "size_mm": "270 x 260 x 290",
+            "size_mm": "270x260x290",
             "delivery": "1-3 Days",
-            "size_inch": "10.6 x 10.2 x 11.4",
+            "size_inch": "10.6x10.2x11.4",
             "price": "0.80",
             "packet_size": "25",
             "price_range": {
@@ -1074,9 +1074,9 @@
         },
         "72": {
             "code": "ASW51",
-            "size_mm": "280 x 229 x 203",
+            "size_mm": "280x229x203",
             "delivery": "4-7 Days",
-            "size_inch": "11 x 9 x 8",
+            "size_inch": "11x9x8",
             "price": "1.23",
             "packet_size": "25",
             "price_range": {
@@ -1090,9 +1090,9 @@
         },
         "73": {
             "code": "ASW127",
-            "size_mm": "300 x 100 x 100",
+            "size_mm": "300x100x100",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 3.9 x 3.9",
+            "size_inch": "11.8x3.9x3.9",
             "price": "0.50",
             "packet_size": "25",
             "price_range": {
@@ -1106,9 +1106,9 @@
         },
         "74": {
             "code": "ASW128",
-            "size_mm": "300 x 150 x 100",
+            "size_mm": "300x150x100",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 5.9 x 3.9",
+            "size_inch": "11.8x5.9x3.9",
             "price": "0.70",
             "packet_size": "25",
             "price_range": {
@@ -1122,9 +1122,9 @@
         },
         "75": {
             "code": "ASW129",
-            "size_mm": "300 x 150 x 150",
+            "size_mm": "300x150x150",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 5.9 x 5.9",
+            "size_inch": "11.8x5.9x5.9",
             "price": "0.74",
             "packet_size": "25",
             "price_range": {
@@ -1138,9 +1138,9 @@
         },
         "76": {
             "code": "ASB302",
-            "size_mm": "300 x 200 x 100",
+            "size_mm": "300x200x100",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 8 x 4",
+            "size_inch": "12x8x4",
             "price": "0.74",
             "packet_size": "25",
             "price_range": {
@@ -1154,9 +1154,9 @@
         },
         "77": {
             "code": "ASB303",
-            "size_mm": "300 x 300 x 100",
+            "size_mm": "300x300x100",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 4",
+            "size_inch": "12x12x4",
             "price": "0.86",
             "packet_size": "25",
             "price_range": {
@@ -1170,9 +1170,9 @@
         },
         "78": {
             "code": "ASW144",
-            "size_mm": "300 x 300 x 200",
+            "size_mm": "300x300x200",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 11.8 x 7.9",
+            "size_inch": "11.8x11.8x7.9",
             "price": "1.00",
             "packet_size": "25",
             "price_range": {
@@ -1186,9 +1186,9 @@
         },
         "79": {
             "code": "ASW343B",
-            "size_mm": "300 x 300 x 300",
+            "size_mm": "300x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 12",
+            "size_inch": "12x12x12",
             "price": "1.08",
             "packet_size": "25",
             "price_range": {
@@ -1202,9 +1202,9 @@
         },
         "80": {
             "code": "ASW32",
-            "size_mm": "305 x 203 x 178",
+            "size_mm": "305x203x178",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 8 x 7",
+            "size_inch": "12x8x7",
             "price": "0.61",
             "packet_size": "25",
             "price_range": {
@@ -1218,9 +1218,9 @@
         },
         "81": {
             "code": "ASW192",
-            "size_mm": "305 x 215 x 80",
+            "size_mm": "305x215x80",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.6 x 3.2",
+            "size_inch": "12.2x8.6x3.2",
             "price": "0.47",
             "packet_size": "25",
             "price_range": {
@@ -1234,9 +1234,9 @@
         },
         "82": {
             "code": "ASW193",
-            "size_mm": "305 x 215 x 140",
+            "size_mm": "305x215x140",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.6 x 5.6",
+            "size_inch": "12.2x8.6x5.6",
             "price": "0.47",
             "packet_size": "25",
             "price_range": {
@@ -1250,9 +1250,9 @@
         },
         "83": {
             "code": "ASW33",
-            "size_mm": "305 x 229 x 102",
+            "size_mm": "305x229x102",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 4",
+            "size_inch": "12x9x4",
             "price": "0.45",
             "packet_size": "25",
             "price_range": {
@@ -1266,9 +1266,9 @@
         },
         "84": {
             "code": "ASW34",
-            "size_mm": "305 x 229 x 127",
+            "size_mm": "305x229x127",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 5",
+            "size_inch": "12x9x5",
             "price": "0.47",
             "packet_size": "25",
             "price_range": {
@@ -1282,9 +1282,9 @@
         },
         "85": {
             "code": "ASW11",
-            "size_mm": "305 x 229 x 152",
+            "size_mm": "305x229x152",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 6",
+            "size_inch": "12x9x6",
             "price": "0.50",
             "packet_size": "25",
             "price_range": {
@@ -1298,9 +1298,9 @@
         },
         "86": {
             "code": "ASW35",
-            "size_mm": "305 x 229 x 178",
+            "size_mm": "305x229x178",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 7",
+            "size_inch": "12x9x7",
             "price": "0.55",
             "packet_size": "25",
             "price_range": {
@@ -1314,9 +1314,9 @@
         },
         "87": {
             "code": "ASW12",
-            "size_mm": "305 x 229 x 229",
+            "size_mm": "305x229x229",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 9",
+            "size_inch": "12x9x9",
             "price": "0.46",
             "packet_size": "25",
             "price_range": {
@@ -1330,9 +1330,9 @@
         },
         "88": {
             "code": "ASW52",
-            "size_mm": "305 x 229 x 279",
+            "size_mm": "305x229x279",
             "delivery": "4-7 Days",
-            "size_inch": "12 x 9 x 11",
+            "size_inch": "12x9x11",
             "price": "0.86",
             "packet_size": "25",
             "price_range": {
@@ -1346,9 +1346,9 @@
         },
         "89": {
             "code": "ASW36",
-            "size_mm": "305 x 254 x 203",
+            "size_mm": "305x254x203",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 10 x 8",
+            "size_inch": "12x10x8",
             "price": "0.87",
             "packet_size": "25",
             "price_range": {
@@ -1362,9 +1362,9 @@
         },
         "90": {
             "code": "ASW14",
-            "size_mm": "305 x 305 x 152",
+            "size_mm": "305x305x152",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 6",
+            "size_inch": "12x12x6",
             "price": "0.96",
             "packet_size": "25",
             "price_range": {
@@ -1378,9 +1378,9 @@
         },
         "91": {
             "code": "ASW15",
-            "size_mm": "305 x 305 x 305",
+            "size_mm": "305x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 12",
+            "size_inch": "12x12x12",
             "price": "1.09",
             "packet_size": "25",
             "price_range": {
@@ -1394,9 +1394,9 @@
         },
         "92": {
             "code": "ASW170",
-            "size_mm": "310 x 215 x 55",
+            "size_mm": "310x215x55",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.5 x 2.2",
+            "size_inch": "12.2x8.5x2.2",
             "price": "0.44",
             "packet_size": "25",
             "price_range": {
@@ -1410,9 +1410,9 @@
         },
         "93": {
             "code": "ASW101",
-            "size_mm": "310 x 215 x 100",
+            "size_mm": "310x215x100",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.5 x 3.9",
+            "size_inch": "12.2x8.5x3.9",
             "price": "0.48",
             "packet_size": "25",
             "price_range": {
@@ -1426,9 +1426,9 @@
         },
         "94": {
             "code": "ASW194",
-            "size_mm": "320 x 240 x110",
+            "size_mm": "320x240x110",
             "delivery": "1-3 Days",
-            "size_inch": "12.8 x 9.6 x 4.4",
+            "size_inch": "12.8x9.6x4.4",
             "price": "0.93",
             "packet_size": "25",
             "price_range": {
@@ -1442,9 +1442,9 @@
         },
         "95": {
             "code": "ASW174",
-            "size_mm": "320 x 250 x 180",
+            "size_mm": "320x250x180",
             "delivery": "1-3 Days",
-            "size_inch": "12.6 x 9.8 x 7.1",
+            "size_inch": "12.6x9.8x7.1",
             "price": "0.94",
             "packet_size": "25",
             "price_range": {
@@ -1458,9 +1458,9 @@
         },
         "96": {
             "code": "ASW278B",
-            "size_mm": "340 x 160 x 290",
+            "size_mm": "340x160x290",
             "delivery": "4-7 Days",
-            "size_inch": "13.3 x 6.2 x 11.4",
+            "size_inch": "13.3x6.2x11.4",
             "price": "1.11",
             "packet_size": "25",
             "price_range": {
@@ -1474,9 +1474,9 @@
         },
         "97": {
             "code": "ASW131",
-            "size_mm": "350 x 100 x 100",
+            "size_mm": "350x100x100",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 3.9 x 3.9",
+            "size_inch": "13.8x3.9x3.9",
             "price": "0.90",
             "packet_size": "25",
             "price_range": {
@@ -1490,9 +1490,9 @@
         },
         "98": {
             "code": "ASW132",
-            "size_mm": "350 x 150 x 100",
+            "size_mm": "350x150x100",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 5.9 x 3.9",
+            "size_inch": "13.8x5.9x3.9",
             "price": "0.92",
             "packet_size": "25",
             "price_range": {
@@ -1506,9 +1506,9 @@
         },
         "99": {
             "code": "ASW133",
-            "size_mm": "350 x 150 x 150",
+            "size_mm": "350x150x150",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 5.9 x 5.9",
+            "size_inch": "13.8x5.9x5.9",
             "price": "0.93",
             "packet_size": "25",
             "price_range": {
@@ -1522,9 +1522,9 @@
         },
         "100": {
             "code": "ASW130",
-            "size_mm": "350 x 175 x 175",
+            "size_mm": "350x175x175",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 6.9 x 6.9",
+            "size_inch": "13.8x6.9x6.9",
             "price": "0.96",
             "packet_size": "25",
             "price_range": {
@@ -1538,9 +1538,9 @@
         },
         "101": {
             "code": "ASW197",
-            "size_mm": "350 x 230 x 140",
+            "size_mm": "350x230x140",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 9.2 x 5.6",
+            "size_inch": "14x9.2x5.6",
             "price": "1.05",
             "packet_size": "25",
             "price_range": {
@@ -1554,9 +1554,9 @@
         },
         "102": {
             "code": "ASW175",
-            "size_mm": "350 x 230 x 250",
+            "size_mm": "350x230x250",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 9.1 x 9.8",
+            "size_inch": "13.8x9.1x9.8",
             "price": "1.08",
             "packet_size": "25",
             "price_range": {
@@ -1570,9 +1570,9 @@
         },
         "103": {
             "code": "ASW54",
-            "size_mm": "350 x 250 x 100",
+            "size_mm": "350x250x100",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 9.8 x 3.9",
+            "size_inch": "13.8x9.8x3.9",
             "price": "0.94",
             "packet_size": "25",
             "price_range": {
@@ -1586,9 +1586,9 @@
         },
         "104": {
             "code": "ASW93",
-            "size_mm": "350 x 250 x 250",
+            "size_mm": "350x250x250",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 9.8 x 9.8",
+            "size_inch": "13.8x9.8x9.8",
             "price": "1.15",
             "packet_size": "25",
             "price_range": {
@@ -1602,9 +1602,9 @@
         },
         "105": {
             "code": "ASW55",
-            "size_mm": "350 x 270 x 140",
+            "size_mm": "350x270x140",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 10.6 x 5.5",
+            "size_inch": "13.8x10.6x5.5",
             "price": "0.76",
             "packet_size": "25",
             "price_range": {
@@ -1618,9 +1618,9 @@
         },
         "106": {
             "code": "ASW199",
-            "size_mm": "350 x 300 x 150",
+            "size_mm": "350x300x150",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 12 x 6",
+            "size_inch": "14x12x6",
             "price": "1.07",
             "packet_size": "25",
             "price_range": {
@@ -1634,9 +1634,9 @@
         },
         "107": {
             "code": "ASW104",
-            "size_mm": "350 x 300 x 200",
+            "size_mm": "350x300x200",
             "delivery": "4-7 Days",
-            "size_inch": "13.8 x 11.8 x 7.9",
+            "size_inch": "13.8x11.8x7.9",
             "price": "0.95",
             "packet_size": "25",
             "price_range": {
@@ -1650,9 +1650,9 @@
         },
         "108": {
             "code": "ASW356",
-            "size_mm": "350 x 300 x 250",
+            "size_mm": "350x300x250",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 11.8 x 9.84",
+            "size_inch": "13.8x11.8x9.84",
             "price": "1.10",
             "packet_size": "25",
             "price_range": {
@@ -1666,9 +1666,9 @@
         },
         "109": {
             "code": "ASW200",
-            "size_mm": "350 x 300 x 300",
+            "size_mm": "350x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 12 x 12",
+            "size_inch": "14x12x12",
             "price": "1.10",
             "packet_size": "25",
             "price_range": {
@@ -1682,9 +1682,9 @@
         },
         "110": {
             "code": "ASW105",
-            "size_mm": "350 x 350 x 200",
+            "size_mm": "350x350x200",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 13.8 x 7.9",
+            "size_inch": "13.8x13.8x7.9",
             "price": "1.03",
             "packet_size": "25",
             "price_range": {
@@ -1698,9 +1698,9 @@
         },
         "111": {
             "code": "ASW56",
-            "size_mm": "350 x 350 x 250",
+            "size_mm": "350x350x250",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 13.8 x 9.8",
+            "size_inch": "13.8x13.8x9.8",
             "price": "1.14",
             "packet_size": "25",
             "price_range": {
@@ -1714,9 +1714,9 @@
         },
         "112": {
             "code": "ASW57B",
-            "size_mm": "350 x 350 x 350",
+            "size_mm": "350x350x350",
             "delivery": "4-7 Days",
-            "size_inch": "14 x 14 x 14",
+            "size_inch": "14x14x14",
             "price": "1.34",
             "packet_size": "25",
             "price_range": {
@@ -1730,9 +1730,9 @@
         },
         "113": {
             "code": "ASW106",
-            "size_mm": "360 x 220 x 180",
+            "size_mm": "360x220x180",
             "delivery": "1-3 Days",
-            "size_inch": "14.2 x 8.7 x 7.1",
+            "size_inch": "14.2x8.7x7.1",
             "price": "1.03",
             "packet_size": "25",
             "price_range": {
@@ -1746,9 +1746,9 @@
         },
         "114": {
             "code": "ASW255B",
-            "size_mm": "360 x 240 x 110",
+            "size_mm": "360x240x110",
             "delivery": "4-7 Days",
-            "size_inch": "14.1 x 9.4 x 4.3",
+            "size_inch": "14.1x9.4x4.3",
             "price": "1.04",
             "packet_size": "25",
             "price_range": {
@@ -1762,9 +1762,9 @@
         },
         "115": {
             "code": "ASW107",
-            "size_mm": "360 x 270 x 160",
+            "size_mm": "360x270x160",
             "delivery": "1-3 Days",
-            "size_inch": "14.2 x 10.6 x 6.3",
+            "size_inch": "14.2x10.6x6.3",
             "price": "1.61",
             "packet_size": "25",
             "price_range": {
@@ -1778,9 +1778,9 @@
         },
         "116": {
             "code": "ASW256B",
-            "size_mm": "370 x 230 x 120",
+            "size_mm": "370x230x120",
             "delivery": "4-7 Days",
-            "size_inch": "14.5 x 9 x 4.7",
+            "size_inch": "14.5x9x4.7",
             "price": "1.04",
             "packet_size": "25",
             "price_range": {
@@ -1794,9 +1794,9 @@
         },
         "117": {
             "code": "ASW18",
-            "size_mm": "375 x 280 x 325",
+            "size_mm": "375x280x325",
             "delivery": "1-3 Days",
-            "size_inch": "14.8 x 11 x 12.8",
+            "size_inch": "14.8x11x12.8",
             "price": "1.09",
             "packet_size": "25",
             "price_range": {
@@ -1810,9 +1810,9 @@
         },
         "118": {
             "code": "ASW224B",
-            "size_mm": "375 x 375 x 225",
+            "size_mm": "375x375x225",
             "delivery": "4-7 Days",
-            "size_inch": "15 x 15 x 9",
+            "size_inch": "15x15x9",
             "price": "1.26",
             "packet_size": "25",
             "price_range": {
@@ -1826,9 +1826,9 @@
         },
         "119": {
             "code": "ASW177",
-            "size_mm": "380 x 254 x 254",
+            "size_mm": "380x254x254",
             "delivery": "1-3 Days",
-            "size_inch": "15 x 10 x 10",
+            "size_inch": "15x10x10",
             "price": "0.66",
             "packet_size": "25",
             "price_range": {
@@ -1842,9 +1842,9 @@
         },
         "120": {
             "code": "ASW39",
-            "size_mm": "380 x 305 x 305",
+            "size_mm": "380x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "15 x 12 x 12",
+            "size_inch": "15x12x12",
             "price": "1.30",
             "packet_size": "25",
             "price_range": {
@@ -1858,9 +1858,9 @@
         },
         "121": {
             "code": "ASW134",
-            "size_mm": "400 x 150 x 150",
+            "size_mm": "400x150x150",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 5.9 x 5.9",
+            "size_inch": "15.7x5.9x5.9",
             "price": "0.83",
             "packet_size": "25",
             "price_range": {
@@ -1874,9 +1874,9 @@
         },
         "122": {
             "code": "ASW135",
-            "size_mm": "400 x 200 x 100",
+            "size_mm": "400x200x100",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 7.9 x 3.9",
+            "size_inch": "15.7x7.9x3.9",
             "price": "1.00",
             "packet_size": "25",
             "price_range": {
@@ -1890,9 +1890,9 @@
         },
         "123": {
             "code": "ASW136",
-            "size_mm": "400 x 200 x 200",
+            "size_mm": "400x200x200",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 7.9 x 7.9",
+            "size_inch": "15.7x7.9x7.9",
             "price": "1.09",
             "packet_size": "25",
             "price_range": {
@@ -1906,9 +1906,9 @@
         },
         "124": {
             "code": "ASB425",
-            "size_mm": "400 x 250 x 150",
+            "size_mm": "400x250x150",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 10 x 6",
+            "size_inch": "16x10x6",
             "price": "1.13",
             "packet_size": "25",
             "price_range": {
@@ -1922,9 +1922,9 @@
         },
         "125": {
             "code": "ASB403",
-            "size_mm": "400 x 300 x 100",
+            "size_mm": "400x300x100",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 4",
+            "size_inch": "16x12x4",
             "price": "0.97",
             "packet_size": "25",
             "price_range": {
@@ -1938,9 +1938,9 @@
         },
         "126": {
             "code": "ASW215B",
-            "size_mm": "400 x 300 x 400",
+            "size_mm": "400x300x400",
             "delivery": "4-7 Days",
-            "size_inch": "16 x 12 x 16",
+            "size_inch": "16x12x16",
             "price": "1.24",
             "packet_size": "25",
             "price_range": {
@@ -1954,9 +1954,9 @@
         },
         "127": {
             "code": "ASW60",
-            "size_mm": "400 x 305 x 180",
+            "size_mm": "400x305x180",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 12 x 7.1",
+            "size_inch": "15.7x12x7.1",
             "price": "1.09",
             "packet_size": "25",
             "price_range": {
@@ -1970,9 +1970,9 @@
         },
         "128": {
             "code": "ASW109",
-            "size_mm": "400 x 330 x 300",
+            "size_mm": "400x330x300",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 13 x 11.8",
+            "size_inch": "15.7x13x11.8",
             "price": "1.32",
             "packet_size": "25",
             "price_range": {
@@ -1986,9 +1986,9 @@
         },
         "129": {
             "code": "ASW225B",
-            "size_mm": "400 x 350 x 250",
+            "size_mm": "400x350x250",
             "delivery": "4-7 Days",
-            "size_inch": "16 x 14 x 10",
+            "size_inch": "16x14x10",
             "price": "1.33",
             "packet_size": "25",
             "price_range": {
@@ -2002,9 +2002,9 @@
         },
         "130": {
             "code": "ASW20",
-            "size_mm": "400 x 370 x 260",
+            "size_mm": "400x370x260",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 14.6 x 10.2",
+            "size_inch": "15.7x14.6x10.2",
             "price": "1.48",
             "packet_size": "25",
             "price_range": {
@@ -2018,9 +2018,9 @@
         },
         "131": {
             "code": "ASB404",
-            "size_mm": "400 x 400 x 100",
+            "size_mm": "400x400x100",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 4",
+            "size_inch": "16x16x4",
             "price": "1.52",
             "packet_size": "25",
             "price_range": {
@@ -2034,9 +2034,9 @@
         },
         "132": {
             "code": "ASW61",
-            "size_mm": "400 x 400 x 200",
+            "size_mm": "400x400x200",
             "delivery": "1-3 Days",
-            "size_inch": "15.7 x 15.7 x 7.9",
+            "size_inch": "15.7x15.7x7.9",
             "price": "1.83",
             "packet_size": "25",
             "price_range": {
@@ -2050,9 +2050,9 @@
         },
         "133": {
             "code": "ASW21",
-            "size_mm": "406 x 406 x 406",
+            "size_mm": "406x406x406",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 16",
+            "size_inch": "16x16x16",
             "price": "1.41",
             "packet_size": "25",
             "price_range": {
@@ -2066,9 +2066,9 @@
         },
         "134": {
             "code": "ASW183",
-            "size_mm": "430 x 300 x 150",
+            "size_mm": "430x300x150",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 11.8 x 5.9",
+            "size_inch": "16.9x11.8x5.9",
             "price": "1.03",
             "packet_size": "25",
             "price_range": {
@@ -2082,9 +2082,9 @@
         },
         "135": {
             "code": "ASW184",
-            "size_mm": "430 x 310 x 250",
+            "size_mm": "430x310x250",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 12.2 x 9.8",
+            "size_inch": "16.9x12.2x9.8",
             "price": "1.36",
             "packet_size": "25",
             "price_range": {
@@ -2098,9 +2098,9 @@
         },
         "136": {
             "code": "ASW28",
-            "size_mm": "430 x 350 x 200",
+            "size_mm": "430x350x200",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 13.8 x 7.9",
+            "size_inch": "16.9x13.8x7.9",
             "price": "1.46",
             "packet_size": "25",
             "price_range": {
@@ -2114,9 +2114,9 @@
         },
         "137": {
             "code": "ASW41",
-            "size_mm": "432 x 305 x 305",
+            "size_mm": "432x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "17 x 12 x 12",
+            "size_inch": "17x12x12",
             "price": "1.30",
             "packet_size": "25",
             "price_range": {
@@ -2130,9 +2130,9 @@
         },
         "138": {
             "code": "ASW22",
-            "size_mm": "445 x 375 x 155",
+            "size_mm": "445x375x155",
             "delivery": "1-3 Days",
-            "size_inch": "17.5 x 14.8 x 6.1",
+            "size_inch": "17.5x14.8x6.1",
             "price": "1.11",
             "packet_size": "25",
             "price_range": {
@@ -2146,9 +2146,9 @@
         },
         "139": {
             "code": "ASW138",
-            "size_mm": "450 x 150 x 100",
+            "size_mm": "450x150x100",
             "delivery": "1-3 Days",
-            "size_inch": "17.7 x 5.9 x 3.9",
+            "size_inch": "17.7x5.9x3.9",
             "price": "0.56",
             "packet_size": "25",
             "price_range": {
@@ -2162,9 +2162,9 @@
         },
         "140": {
             "code": "ASW139",
-            "size_mm": "450 x 150 x 150",
+            "size_mm": "450x150x150",
             "delivery": "1-3 Days",
-            "size_inch": "17.7 x 5.9 x 5.9",
+            "size_inch": "17.7x5.9x5.9",
             "price": "1.05",
             "packet_size": "25",
             "price_range": {
@@ -2178,9 +2178,9 @@
         },
         "141": {
             "code": "ASW227B",
-            "size_mm": "450 x 300 x 300",
+            "size_mm": "450x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 12",
+            "size_inch": "18x12x12",
             "price": "1.54",
             "packet_size": "25",
             "price_range": {
@@ -2194,9 +2194,9 @@
         },
         "142": {
             "code": "ASB454",
-            "size_mm": "457 x 400 x 150",
+            "size_mm": "457x400x150",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 16 x 6",
+            "size_inch": "18x16x6",
             "price": "1.39",
             "packet_size": "25",
             "price_range": {
@@ -2210,9 +2210,9 @@
         },
         "143": {
             "code": "ASW89",
-            "size_mm": "457 x 254 x 102",
+            "size_mm": "457x254x102",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 10 x 4",
+            "size_inch": "18x10x4",
             "price": "0.66",
             "packet_size": "25",
             "price_range": {
@@ -2226,9 +2226,9 @@
         },
         "144": {
             "code": "ASW90",
-            "size_mm": "457 x 254 x 127",
+            "size_mm": "457x254x127",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 10 x 5",
+            "size_inch": "18x10x5",
             "price": "0.72",
             "packet_size": "25",
             "price_range": {
@@ -2242,9 +2242,9 @@
         },
         "145": {
             "code": "ASW211",
-            "size_mm": "457 x 254 x 203",
+            "size_mm": "457x254x203",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 10 x 8",
+            "size_inch": "18x10x8",
             "price": "0.92",
             "packet_size": "25",
             "price_range": {
@@ -2258,9 +2258,9 @@
         },
         "146": {
             "code": "ASW86",
-            "size_mm": "457 x 305 x 74",
+            "size_mm": "457x305x74",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 2.9",
+            "size_inch": "18x12x2.9",
             "price": "0.86",
             "packet_size": "25",
             "price_range": {
@@ -2274,9 +2274,9 @@
         },
         "147": {
             "code": "ASW87",
-            "size_mm": "457 x 305 x 127",
+            "size_mm": "457x305x127",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 5",
+            "size_inch": "18x12x5",
             "price": "0.92",
             "packet_size": "25",
             "price_range": {
@@ -2290,9 +2290,9 @@
         },
         "148": {
             "code": "ASW23",
-            "size_mm": "457 x 305 x 152",
+            "size_mm": "457x305x152",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 6",
+            "size_inch": "18x12x6",
             "price": "0.94",
             "packet_size": "25",
             "price_range": {
@@ -2306,9 +2306,9 @@
         },
         "149": {
             "code": "ASW85",
-            "size_mm": "457 x 305 x 178",
+            "size_mm": "457x305x178",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 7",
+            "size_inch": "18x12x7",
             "price": "1.10",
             "packet_size": "25",
             "price_range": {
@@ -2322,9 +2322,9 @@
         },
         "150": {
             "code": "ASW88",
-            "size_mm": "457 x 305 x 203",
+            "size_mm": "457x305x203",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 8",
+            "size_inch": "18x12x8",
             "price": "1.17",
             "packet_size": "25",
             "price_range": {
@@ -2338,9 +2338,9 @@
         },
         "151": {
             "code": "ASW43",
-            "size_mm": "457 x 457 x 254",
+            "size_mm": "457x457x254",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 10",
+            "size_inch": "18x18x10",
             "price": "1.89",
             "packet_size": "25",
             "price_range": {
@@ -2354,9 +2354,9 @@
         },
         "152": {
             "code": "ASW76",
-            "size_mm": "457 x 457 x 305",
+            "size_mm": "457x457x305",
             "delivery": "4-7 Days",
-            "size_inch": "18 x 18 x 12",
+            "size_inch": "18x18x12",
             "price": "2.04",
             "packet_size": "25",
             "price_range": {
@@ -2370,9 +2370,9 @@
         },
         "153": {
             "code": "ASW77",
-            "size_mm": "457 x 457 x 457",
+            "size_mm": "457x457x457",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 18",
+            "size_inch": "18x18x18",
             "price": "2.43",
             "packet_size": "25",
             "price_range": {
@@ -2386,9 +2386,9 @@
         },
         "154": {
             "code": "ASW228B",
-            "size_mm": "475 x 275 x 325",
+            "size_mm": "475x275x325",
             "delivery": "4-7 Days",
-            "size_inch": "19 x 11 x 13",
+            "size_inch": "19x11x13",
             "price": "1.43",
             "packet_size": "25",
             "price_range": {
@@ -2402,9 +2402,9 @@
         },
         "155": {
             "code": "ASW67",
-            "size_mm": "480 x 360 x 300",
+            "size_mm": "480x360x300",
             "delivery": "4-7 Days",
-            "size_inch": "18.9 x 14.2 x 11.8",
+            "size_inch": "18.9x14.2x11.8",
             "price": "1.92",
             "packet_size": "25",
             "price_range": {
@@ -2418,9 +2418,9 @@
         },
         "156": {
             "code": "ASB503",
-            "size_mm": "500 x 300 x 150",
+            "size_mm": "500x300x150",
             "delivery": "4-7 Days",
-            "size_inch": "20 x 12 x 6",
+            "size_inch": "20x12x6",
             "price": "1.68",
             "packet_size": "25",
             "price_range": {
@@ -2434,9 +2434,9 @@
         },
         "157": {
             "code": "ASW112",
-            "size_mm": "500 x 300 x 300",
+            "size_mm": "500x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 11.8 x 11.8",
+            "size_inch": "19.7x11.8x11.8",
             "price": "0.86",
             "packet_size": "25",
             "price_range": {
@@ -2450,9 +2450,9 @@
         },
         "158": {
             "code": "ASW68",
-            "size_mm": "500 x 356 x 356",
+            "size_mm": "500x356x356",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 14 x 14",
+            "size_inch": "19.7x14x14",
             "price": "1.59",
             "packet_size": "25",
             "price_range": {
@@ -2466,9 +2466,9 @@
         },
         "159": {
             "code": "ASB504",
-            "size_mm": "500 x 400 x 150",
+            "size_mm": "500x400x150",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 16 x 6",
+            "size_inch": "20x16x6",
             "price": "1.09",
             "packet_size": "25",
             "price_range": {
@@ -2482,9 +2482,9 @@
         },
         "160": {
             "code": "ASW69",
-            "size_mm": "500 x 400 x 250",
+            "size_mm": "500x400x250",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 15.7 x 9.8",
+            "size_inch": "19.7x15.7x9.8",
             "price": "1.92",
             "packet_size": "25",
             "price_range": {
@@ -2498,9 +2498,9 @@
         },
         "161": {
             "code": "ASW114",
-            "size_mm": "500 x 400 x 300",
+            "size_mm": "500x400x300",
             "delivery": "4-7 Days",
-            "size_inch": "19.7 x 15.7 x 11.8",
+            "size_inch": "19.7x15.7x11.8",
             "price": "1.99",
             "packet_size": "25",
             "price_range": {
@@ -2514,9 +2514,9 @@
         },
         "162": {
             "code": "ASW70",
-            "size_mm": "500 x 400 x 400",
+            "size_mm": "500x400x400",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 15.7 x 15.7",
+            "size_inch": "19.7x15.7x15.7",
             "price": "2.08",
             "packet_size": "25",
             "price_range": {
@@ -2530,9 +2530,9 @@
         },
         "163": {
             "code": "ASW149B",
-            "size_mm": "500 x 500 x 400",
+            "size_mm": "500x500x400",
             "delivery": "4-7 Days",
-            "size_inch": "20 x 20 x 16",
+            "size_inch": "20x20x16",
             "price": "2.71",
             "packet_size": "20",
             "price_range": {
@@ -2546,9 +2546,9 @@
         },
         "164": {
             "code": "ASW79",
-            "size_mm": "500 x 500 x 500",
+            "size_mm": "500x500x500",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 19.7 x 19.7",
+            "size_inch": "19.7x19.7x19.7",
             "price": "2.20",
             "packet_size": "25",
             "price_range": {
@@ -2562,9 +2562,9 @@
         },
         "165": {
             "code": "CASW200",
-            "size_mm": "518 x 398 x 374",
+            "size_mm": "518x398x374",
             "delivery": "1-3 Days",
-            "size_inch": "20.5 x 16 x 15.6",
+            "size_inch": "20.5x16x15.6",
             "price": "1.65",
             "packet_size": "25",
             "price_range": {
@@ -2578,9 +2578,9 @@
         },
         "166": {
             "code": "ASW187",
-            "size_mm": "520 x 250 x 80",
+            "size_mm": "520x250x80",
             "delivery": "1-3 Days",
-            "size_inch": "20.5 x 9.8 x 3.1",
+            "size_inch": "20.5x9.8x3.1",
             "price": "0.92",
             "packet_size": "25",
             "price_range": {
@@ -2594,9 +2594,9 @@
         },
         "167": {
             "code": "ASW230B",
-            "size_mm": "550 x 200 x 400",
+            "size_mm": "550x200x400",
             "delivery": "4-7 Days",
-            "size_inch": "22 x 8 x 16",
+            "size_inch": "22x8x16",
             "price": "1.25",
             "packet_size": "25",
             "price_range": {
@@ -2610,9 +2610,9 @@
         },
         "168": {
             "code": "ASB553",
-            "size_mm": "550 x 350 x 100",
+            "size_mm": "550x350x100",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 14 x 4",
+            "size_inch": "22x14x4",
             "price": "1.15",
             "packet_size": "25",
             "price_range": {
@@ -2626,9 +2626,9 @@
         },
         "169": {
             "code": "ASW237B",
-            "size_mm": "550 x 450 x 450",
+            "size_mm": "550x450x450",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 18 x 18",
+            "size_inch": "22x18x18",
             "price": "2.26",
             "packet_size": "20",
             "price_range": {
@@ -2642,9 +2642,9 @@
         },
         "170": {
             "code": "ASW238B",
-            "size_mm": "575 x 425 x 475",
+            "size_mm": "575x425x475",
             "delivery": "4-7 Days",
-            "size_inch": "23 x 17 x 19",
+            "size_inch": "23x17x19",
             "price": "2.29",
             "packet_size": "20",
             "price_range": {
@@ -2658,9 +2658,9 @@
         },
         "171": {
             "code": "ASW223B",
-            "size_mm": "600 x 100 x 600",
+            "size_mm": "600x100x600",
             "delivery": "4-7 Days",
-            "size_inch": "24 x 4 x 24",
+            "size_inch": "24x4x24",
             "price": "1.32",
             "packet_size": "25",
             "price_range": {
@@ -2674,9 +2674,9 @@
         },
         "172": {
             "code": "ASW232B",
-            "size_mm": "600 x 150 x 450",
+            "size_mm": "600x150x450",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 6 x 18",
+            "size_inch": "24x6x18",
             "price": "1.13",
             "packet_size": "25",
             "price_range": {
@@ -2690,9 +2690,9 @@
         },
         "173": {
             "code": "ASW204",
-            "size_mm": "600 x 200 x 100",
+            "size_mm": "600x200x100",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 8 x 4",
+            "size_inch": "24x8x4",
             "price": "0.93",
             "packet_size": "25",
             "price_range": {
@@ -2706,9 +2706,9 @@
         },
         "174": {
             "code": "ASW115",
-            "size_mm": "600 x 300 x 300",
+            "size_mm": "600x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 11.8 x 11.8",
+            "size_inch": "23.6x11.8x11.8",
             "price": "1.51",
             "packet_size": "25",
             "price_range": {
@@ -2722,9 +2722,9 @@
         },
         "175": {
             "code": "ASW116",
-            "size_mm": "600 x 400 x 200",
+            "size_mm": "600x400x200",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 15.7 x 7.9",
+            "size_inch": "23.6x15.7x7.9",
             "price": "1.53",
             "packet_size": "25",
             "price_range": {
@@ -2738,9 +2738,9 @@
         },
         "176": {
             "code": "ASW74",
-            "size_mm": "600 x 400 x 300",
+            "size_mm": "600x400x300",
             "delivery": "4-7 Days",
-            "size_inch": "23.6 x 15.7 x 11.8",
+            "size_inch": "23.6x15.7x11.8",
             "price": "2.07",
             "packet_size": "25",
             "price_range": {
@@ -2754,9 +2754,9 @@
         },
         "177": {
             "code": "ASW75",
-            "size_mm": "600 x 400 x 400",
+            "size_mm": "600x400x400",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 15.7 x 15.7",
+            "size_inch": "23.6x15.7x15.7",
             "price": "2.28",
             "packet_size": "25",
             "price_range": {
@@ -2770,9 +2770,9 @@
         },
         "178": {
             "code": "ASW117/Q",
-            "size_mm": "600 x 500 x 400",
+            "size_mm": "600x500x400",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 19.7 x 15.7",
+            "size_inch": "23.6x19.7x15.7",
             "price": "3.16",
             "packet_size": "10",
             "price_range": {
@@ -2786,9 +2786,9 @@
         },
         "179": {
             "code": "ASW80",
-            "size_mm": "610 x 610 x 610",
+            "size_mm": "610x610x610",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 24 x 24",
+            "size_inch": "24x24x24",
             "price": "3.61",
             "packet_size": "10",
             "price_range": {
@@ -2802,9 +2802,9 @@
         },
         "180": {
             "code": "ASW118",
-            "size_mm": "635 x 305 x 330",
+            "size_mm": "635x305x330",
             "delivery": "1-3 Days",
-            "size_inch": "25 x 12 x 13",
+            "size_inch": "25x12x13",
             "price": "1.62",
             "packet_size": "25",
             "price_range": {
@@ -2818,9 +2818,9 @@
         },
         "181": {
             "code": "ASW119",
-            "size_mm": "650 x 450 x 500",
+            "size_mm": "650x450x500",
             "delivery": "1-3 Days",
-            "size_inch": "25.6 x 17.7 x 19.7",
+            "size_inch": "25.6x17.7x19.7",
             "price": "2.65",
             "packet_size": "10",
             "price_range": {
@@ -2834,9 +2834,9 @@
         },
         "182": {
             "code": "ASB703",
-            "size_mm": "700 x 300 x 150",
+            "size_mm": "700x300x150",
             "delivery": "1-3 Days",
-            "size_inch": "28 x 12 x 6",
+            "size_inch": "28x12x6",
             "price": "1.53",
             "packet_size": "25",
             "price_range": {
@@ -2850,9 +2850,9 @@
         },
         "183": {
             "code": "ASW84/Q",
-            "size_mm": "800 x 500 x 400",
+            "size_mm": "800x500x400",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 19.7 x 15.7",
+            "size_inch": "31.5x19.7x15.7",
             "price": "3.97",
             "packet_size": "10",
             "price_range": {
@@ -2866,9 +2866,9 @@
         },
         "184": {
             "code": "ASW156",
-            "size_mm": "800 x 600 x 300",
+            "size_mm": "800x600x300",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 23.6 x 11.8",
+            "size_inch": "31.5x23.6x11.8",
             "price": "3.97",
             "packet_size": "10",
             "price_range": {
@@ -2882,9 +2882,9 @@
         },
         "185": {
             "code": "ASW157",
-            "size_mm": "800 x 600 x 400",
+            "size_mm": "800x600x400",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 23.6 x 15.7",
+            "size_inch": "31.5x23.6x15.7",
             "price": "4.54",
             "packet_size": "10",
             "price_range": {
@@ -2898,9 +2898,9 @@
         },
         "186": {
             "code": "ASW122",
-            "size_mm": "1000 x 500 x 500",
+            "size_mm": "1000x500x500",
             "delivery": "1-3 Days",
-            "size_inch": "39.4 x 19.7 x 19.7",
+            "size_inch": "39.4x19.7x19.7",
             "price": "4.75",
             "packet_size": "10",
             "price_range": {
@@ -2914,9 +2914,9 @@
         },
         "187": {
             "code": "ASW06",
-            "size_mm": "229 x 170 x 170",
+            "size_mm": "229x170x170",
             "delivery": null,
-            "size_inch": "9 x 6.7 x 6.7",
+            "size_inch": "9x6.7x6.7",
             "price": "0.78",
             "packet_size": "25",
             "price_range": {
@@ -2930,9 +2930,9 @@
         },
         "188": {
             "code": "ASW341B",
-            "size_mm": "300 x 200 x 170",
+            "size_mm": "300x200x170",
             "delivery": "2-3 Days",
-            "size_inch": "12 x 8 x 6.8",
+            "size_inch": "12x8x6.8",
             "price": "0.80",
             "packet_size": "25",
             "price_range": {
@@ -2946,9 +2946,9 @@
         },
         "189": {
             "code": "ASW66",
-            "size_mm": "480 x 280 x 330",
+            "size_mm": "480x280x330",
             "delivery": "1-3 Days",
-            "size_inch": "18.9 x 11 x 13",
+            "size_inch": "18.9x11x13",
             "price": "2.44",
             "packet_size": "25",
             "price_range": {
@@ -2962,9 +2962,9 @@
         },
         "190": {
             "code": "ABB15/B",
-            "size_mm": "179 x 119 x 250",
+            "size_mm": "179x119x250",
             "delivery": "1-3 Days",
-            "size_inch": "7 x 4.7 x 9.8",
+            "size_inch": "7x4.7x9.8",
             "price": "0.66",
             "packet_size": "10",
             "price_range": {
@@ -2978,9 +2978,9 @@
         },
         "191": {
             "code": "ADW00",
-            "size_mm": "200 x 140 x 140",
+            "size_mm": "200x140x140",
             "delivery": "1-3 Days",
-            "size_inch": "7.9 x 5.5 x 5.5",
+            "size_inch": "7.9x5.5x5.5",
             "price": "0.60",
             "packet_size": "10",
             "price_range": {
@@ -2994,9 +2994,9 @@
         },
         "192": {
             "code": "ADW66",
-            "size_mm": "200 x 200 x 200",
+            "size_mm": "200x200x200",
             "delivery": "1-3 Days",
-            "size_inch": "7.9 x 7.9 x 7.9",
+            "size_inch": "7.9x7.9x7.9",
             "price": "0.74",
             "packet_size": "10",
             "price_range": {
@@ -3010,9 +3010,9 @@
         },
         "193": {
             "code": "ADW141",
-            "size_mm": "225 x 225 x 200",
+            "size_mm": "225x225x200",
             "delivery": "1-3 Days",
-            "size_inch": "9 x 9 x 8",
+            "size_inch": "9x9x8",
             "price": "0.99",
             "packet_size": "10",
             "price_range": {
@@ -3026,9 +3026,9 @@
         },
         "194": {
             "code": "ADW90",
-            "size_mm": "229 x 152 x 152",
+            "size_mm": "229x152x152",
             "delivery": "1-3 Days",
-            "size_inch": "9 x 6 x 6",
+            "size_inch": "9x6x6",
             "price": "0.69",
             "packet_size": "10",
             "price_range": {
@@ -3042,9 +3042,9 @@
         },
         "195": {
             "code": "ADW142",
-            "size_mm": "245 x 180 x 170",
+            "size_mm": "245x180x170",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 7.2 x 6.8",
+            "size_inch": "9.8x7.2x6.8",
             "price": "0.92",
             "packet_size": "10",
             "price_range": {
@@ -3058,9 +3058,9 @@
         },
         "196": {
             "code": "ADW67",
-            "size_mm": "250 x 200 x 150",
+            "size_mm": "250x200x150",
             "delivery": "1-3 Days",
-            "size_inch": "9.8 x 7.9 x 5.9",
+            "size_inch": "9.8x7.9x5.9",
             "price": "0.70",
             "packet_size": "10",
             "price_range": {
@@ -3074,9 +3074,9 @@
         },
         "197": {
             "code": "ADW20",
-            "size_mm": "254 x 203 x 152",
+            "size_mm": "254x203x152",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 8 x 6",
+            "size_inch": "10x8x6",
             "price": "0.87",
             "packet_size": "10",
             "price_range": {
@@ -3090,9 +3090,9 @@
         },
         "198": {
             "code": "ADW68",
-            "size_mm": "254 x 254 x 102",
+            "size_mm": "254x254x102",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 10 x 4",
+            "size_inch": "10x10x4",
             "price": "1.13",
             "packet_size": "10",
             "price_range": {
@@ -3106,9 +3106,9 @@
         },
         "199": {
             "code": "ADW21",
-            "size_mm": "254 x 254 x 254",
+            "size_mm": "254x254x254",
             "delivery": "1-3 Days",
-            "size_inch": "10 x 10 x 10",
+            "size_inch": "10x10x10",
             "price": "1.46",
             "packet_size": "10",
             "price_range": {
@@ -3122,9 +3122,9 @@
         },
         "200": {
             "code": "ADW01",
-            "size_mm": "265 x 225 x 180",
+            "size_mm": "265x225x180",
             "delivery": "1-3 Days",
-            "size_inch": "10.4 x 8.9 x 7.1",
+            "size_inch": "10.4x8.9x7.1",
             "price": "0.78",
             "packet_size": "10",
             "price_range": {
@@ -3138,9 +3138,9 @@
         },
         "201": {
             "code": "ADW02",
-            "size_mm": "272 x 200 x 300",
+            "size_mm": "272x200x300",
             "delivery": "1-3 Days",
-            "size_inch": "10.7 x 7.9 x 11.8",
+            "size_inch": "10.7x7.9x11.8",
             "price": "0.92",
             "packet_size": "10",
             "price_range": {
@@ -3154,9 +3154,9 @@
         },
         "202": {
             "code": "ADW03",
-            "size_mm": "280 x 170 x 180",
+            "size_mm": "280x170x180",
             "delivery": "1-3 Days",
-            "size_inch": "11 x 6.7 x 7.1",
+            "size_inch": "11x6.7x7.1",
             "price": "0.88",
             "packet_size": "10",
             "price_range": {
@@ -3170,9 +3170,9 @@
         },
         "203": {
             "code": "ASBD302",
-            "size_mm": "300 x 200 x 100",
+            "size_mm": "300x200x100",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 8 x 4",
+            "size_inch": "12x8x4",
             "price": "0.86",
             "packet_size": "10",
             "price_range": {
@@ -3186,9 +3186,9 @@
         },
         "204": {
             "code": "ADW69",
-            "size_mm": "300 x 200 x 170",
+            "size_mm": "300x200x170",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 7.9 x 6.7",
+            "size_inch": "11.8x7.9x6.7",
             "price": "1.36",
             "packet_size": "10",
             "price_range": {
@@ -3202,9 +3202,9 @@
         },
         "205": {
             "code": "ADW70",
-            "size_mm": "300 x 200 x 200",
+            "size_mm": "300x200x200",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 7.9 x 7.9",
+            "size_inch": "11.8x7.9x7.9",
             "price": "1.51",
             "packet_size": "10",
             "price_range": {
@@ -3218,9 +3218,9 @@
         },
         "206": {
             "code": "ADW13",
-            "size_mm": "300 x 250 x 200",
+            "size_mm": "300x250x200",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 9.8 x 7.9",
+            "size_inch": "11.8x9.8x7.9",
             "price": "1.84",
             "packet_size": "10",
             "price_range": {
@@ -3234,9 +3234,9 @@
         },
         "207": {
             "code": "ASBD303",
-            "size_mm": "300 x 300 x 100",
+            "size_mm": "300x300x100",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 4",
+            "size_inch": "12x12x4",
             "price": "1.14",
             "packet_size": "10",
             "price_range": {
@@ -3250,9 +3250,9 @@
         },
         "208": {
             "code": "ADW124",
-            "size_mm": "300 x 300 x 200",
+            "size_mm": "300x300x200",
             "delivery": "1-3 Days",
-            "size_inch": "11.8 x 11.8 x 7.9",
+            "size_inch": "11.8x11.8x7.9",
             "price": "2.00",
             "packet_size": "10",
             "price_range": {
@@ -3266,9 +3266,9 @@
         },
         "209": {
             "code": "ADW62",
-            "size_mm": "300 x 300 x 700",
+            "size_mm": "300x300x700",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 28",
+            "size_inch": "12x12x28",
             "price": "3.02",
             "packet_size": "5",
             "price_range": {
@@ -3282,9 +3282,9 @@
         },
         "210": {
             "code": "ADW36",
-            "size_mm": "305 x 229 x 152",
+            "size_mm": "305x229x152",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 6",
+            "size_inch": "12x9x6",
             "price": "1.14",
             "packet_size": "10",
             "price_range": {
@@ -3298,9 +3298,9 @@
         },
         "211": {
             "code": "ADW22",
-            "size_mm": "305 x 229 x 229",
+            "size_mm": "305x229x229",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 9",
+            "size_inch": "12x9x9",
             "price": "1.20",
             "packet_size": "10",
             "price_range": {
@@ -3314,9 +3314,9 @@
         },
         "212": {
             "code": "ADW37",
-            "size_mm": "305 x 229 x 254",
+            "size_mm": "305x229x254",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 10",
+            "size_inch": "12x9x10",
             "price": "1.33",
             "packet_size": "10",
             "price_range": {
@@ -3330,9 +3330,9 @@
         },
         "213": {
             "code": "ADW23",
-            "size_mm": "305 x 229 x 305",
+            "size_mm": "305x229x305",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 9 x 12",
+            "size_inch": "12x9x12",
             "price": "1.51",
             "packet_size": "10",
             "price_range": {
@@ -3346,9 +3346,9 @@
         },
         "214": {
             "code": "ADW114",
-            "size_mm": "305 x 305 x 152",
+            "size_mm": "305x305x152",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 6",
+            "size_inch": "12x12x6",
             "price": "1.62",
             "packet_size": "10",
             "price_range": {
@@ -3362,9 +3362,9 @@
         },
         "215": {
             "code": "ADW24",
-            "size_mm": "305 x 305 x 305",
+            "size_mm": "305x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "12 x 12 x 12",
+            "size_inch": "12x12x12",
             "price": "1.60",
             "packet_size": "10",
             "price_range": {
@@ -3378,9 +3378,9 @@
         },
         "216": {
             "code": "ADW71",
-            "size_mm": "310 x 220 x 100",
+            "size_mm": "310x220x100",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.7 x 3.9",
+            "size_inch": "12.2x8.7x3.9",
             "price": "1.09",
             "packet_size": "10",
             "price_range": {
@@ -3394,9 +3394,9 @@
         },
         "217": {
             "code": "ADW125",
-            "size_mm": "310 x 220 x 150",
+            "size_mm": "310x220x150",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.7 x 5.9",
+            "size_inch": "12.2x8.7x5.9",
             "price": "1.22",
             "packet_size": "10",
             "price_range": {
@@ -3410,9 +3410,9 @@
         },
         "218": {
             "code": "ADW35",
-            "size_mm": "310 x 220 x 250",
+            "size_mm": "310x220x250",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.7 x 9.8",
+            "size_inch": "12.2x8.7x9.8",
             "price": "1.63",
             "packet_size": "10",
             "price_range": {
@@ -3426,9 +3426,9 @@
         },
         "219": {
             "code": "ADW126",
-            "size_mm": "310 x 220 x 300",
+            "size_mm": "310x220x300",
             "delivery": "1-3 Days",
-            "size_inch": "12.2 x 8.7 x 11.8",
+            "size_inch": "12.2x8.7x11.8",
             "price": "1.72",
             "packet_size": "10",
             "price_range": {
@@ -3442,9 +3442,9 @@
         },
         "220": {
             "code": "ADW04",
-            "size_mm": "339 x 289 x 354",
+            "size_mm": "339x289x354",
             "delivery": "1-3 Days",
-            "size_inch": "13.3 x 11.4 x 13.9",
+            "size_inch": "13.3x11.4x13.9",
             "price": "2.12",
             "packet_size": "10",
             "price_range": {
@@ -3458,9 +3458,9 @@
         },
         "221": {
             "code": "ADW127",
-            "size_mm": "340 x 240 x 240",
+            "size_mm": "340x240x240",
             "delivery": "1-3 Days",
-            "size_inch": "13.4 x 9.4 x 9.4",
+            "size_inch": "13.4x9.4x9.4",
             "price": "1.55",
             "packet_size": "10",
             "price_range": {
@@ -3474,9 +3474,9 @@
         },
         "222": {
             "code": "ADW16",
-            "size_mm": "350 x 220 x 200",
+            "size_mm": "350x220x200",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 8.7 x 7.9",
+            "size_inch": "13.8x8.7x7.9",
             "price": "1.48",
             "packet_size": "10",
             "price_range": {
@@ -3490,9 +3490,9 @@
         },
         "223": {
             "code": "ADW38",
-            "size_mm": "350 x 230 x 180",
+            "size_mm": "350x230x180",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 9.1 x 7.1",
+            "size_inch": "13.8x9.1x7.1",
             "price": "1.55",
             "packet_size": "10",
             "price_range": {
@@ -3506,9 +3506,9 @@
         },
         "224": {
             "code": "ADW17",
-            "size_mm": "350 x 230 x 250",
+            "size_mm": "350x230x250",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 9.1 x 9.8",
+            "size_inch": "13.8x9.1x9.8",
             "price": "1.86",
             "packet_size": "10",
             "price_range": {
@@ -3522,9 +3522,9 @@
         },
         "225": {
             "code": "ADW144",
-            "size_mm": "350 x 250 x 120",
+            "size_mm": "350x250x120",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 10 x 4.8",
+            "size_inch": "14x10x4.8",
             "price": "1.67",
             "packet_size": "10",
             "price_range": {
@@ -3538,9 +3538,9 @@
         },
         "226": {
             "code": "ADW72",
-            "size_mm": "350 x 270 x 140",
+            "size_mm": "350x270x140",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 10.6 x 5.5",
+            "size_inch": "13.8x10.6x5.5",
             "price": "1.86",
             "packet_size": "10",
             "price_range": {
@@ -3554,9 +3554,9 @@
         },
         "227": {
             "code": "ADW73",
-            "size_mm": "350 x 350 x 200",
+            "size_mm": "350x350x200",
             "delivery": "1-3 Days",
-            "size_inch": "13.8 x 13.8 x 7.9",
+            "size_inch": "13.8x13.8x7.9",
             "price": "2.34",
             "packet_size": "10",
             "price_range": {
@@ -3570,9 +3570,9 @@
         },
         "228": {
             "code": "ADW39",
-            "size_mm": "356 x 260 x 305",
+            "size_mm": "356x260x305",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 10.2 x 12",
+            "size_inch": "14x10.2x12",
             "price": "2.31",
             "packet_size": "10",
             "price_range": {
@@ -3586,9 +3586,9 @@
         },
         "229": {
             "code": "ADW25",
-            "size_mm": "356 x 279 x 279",
+            "size_mm": "356x279x279",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 11 x 11",
+            "size_inch": "14x11x11",
             "price": "2.16",
             "packet_size": "10",
             "price_range": {
@@ -3602,9 +3602,9 @@
         },
         "230": {
             "code": "ADW26",
-            "size_mm": "356 x 356 x 356",
+            "size_mm": "356x356x356",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 14 x 14",
+            "size_inch": "14x14x14",
             "price": "2.81",
             "packet_size": "10",
             "price_range": {
@@ -3618,9 +3618,9 @@
         },
         "231": {
             "code": "ADW40",
-            "size_mm": "356 x 356 x 305",
+            "size_mm": "356x356x305",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 14 x 12",
+            "size_inch": "14x14x12",
             "price": "2.80",
             "packet_size": "10",
             "price_range": {
@@ -3634,9 +3634,9 @@
         },
         "232": {
             "code": "ADW128",
-            "size_mm": "370 x 350 x 400",
+            "size_mm": "370x350x400",
             "delivery": "4-7 Days",
-            "size_inch": "14.6 x 13.8 x 15.7",
+            "size_inch": "14.6x13.8x15.7",
             "price": "2.84",
             "packet_size": "10",
             "price_range": {
@@ -3650,9 +3650,9 @@
         },
         "233": {
             "code": "ADW130",
-            "size_mm": "380 x 180 x 200",
+            "size_mm": "380x180x200",
             "delivery": "4-7 Days",
-            "size_inch": "15 x 7.1 x 7.9",
+            "size_inch": "15x7.1x7.9",
             "price": "1.92",
             "packet_size": "10",
             "price_range": {
@@ -3666,9 +3666,9 @@
         },
         "234": {
             "code": "ADW131",
-            "size_mm": "380 x 280 x 300",
+            "size_mm": "380x280x300",
             "delivery": "1-3 Days",
-            "size_inch": "15 x 11 x 11.8",
+            "size_inch": "15x11x11.8",
             "price": "2.01",
             "packet_size": "10",
             "price_range": {
@@ -3682,9 +3682,9 @@
         },
         "235": {
             "code": "ADW05",
-            "size_mm": "380 x 330 x 254",
+            "size_mm": "380x330x254",
             "delivery": "1-3 Days",
-            "size_inch": "15 x 13 x 10",
+            "size_inch": "15x13x10",
             "price": "2.55",
             "packet_size": "10",
             "price_range": {
@@ -3698,9 +3698,9 @@
         },
         "236": {
             "code": "ADW132",
-            "size_mm": "380 x 380 x 200",
+            "size_mm": "380x380x200",
             "delivery": "1-3 Days",
-            "size_inch": "15 x 15 x 7.9",
+            "size_inch": "15x15x7.9",
             "price": "2.62",
             "packet_size": "10",
             "price_range": {
@@ -3714,9 +3714,9 @@
         },
         "237": {
             "code": "ASBD425",
-            "size_mm": "400 x 250 x 100",
+            "size_mm": "400x250x100",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 10 x 4",
+            "size_inch": "16x10x4",
             "price": "1.31",
             "packet_size": "10",
             "price_range": {
@@ -3730,9 +3730,9 @@
         },
         "238": {
             "code": "ADW145",
-            "size_mm": "400 x 250 x 150",
+            "size_mm": "400x250x150",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 10 x 6",
+            "size_inch": "16x10x6",
             "price": "1.63",
             "packet_size": "10",
             "price_range": {
@@ -3746,9 +3746,9 @@
         },
         "239": {
             "code": "ASBD403",
-            "size_mm": "400 x 300 x 100",
+            "size_mm": "400x300x100",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 4",
+            "size_inch": "16x12x4",
             "price": "1.79",
             "packet_size": "10",
             "price_range": {
@@ -3762,9 +3762,9 @@
         },
         "240": {
             "code": "ADW146",
-            "size_mm": "400 x 300 x 200",
+            "size_mm": "400x300x200",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 8",
+            "size_inch": "16x12x8",
             "price": "1.95",
             "packet_size": "10",
             "price_range": {
@@ -3778,9 +3778,9 @@
         },
         "241": {
             "code": "ASBD404",
-            "size_mm": "400 x 400 x 100",
+            "size_mm": "400x400x100",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 4",
+            "size_inch": "16x16x4",
             "price": "1.69",
             "packet_size": "10",
             "price_range": {
@@ -3794,9 +3794,9 @@
         },
         "242": {
             "code": "ADW147",
-            "size_mm": "400 x 400 x 350",
+            "size_mm": "400x400x350",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 14",
+            "size_inch": "16x16x14",
             "price": "2.29",
             "packet_size": "10",
             "price_range": {
@@ -3810,9 +3810,9 @@
         },
         "243": {
             "code": "ADW63",
-            "size_mm": "400 x 400 x 800",
+            "size_mm": "400x400x800",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 32",
+            "size_inch": "16x16x32",
             "price": "5.46",
             "packet_size": "5",
             "price_range": {
@@ -3826,9 +3826,9 @@
         },
         "244": {
             "code": "ADW64",
-            "size_mm": "400 x 400 x 1200",
+            "size_mm": "400x400x1200",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 48",
+            "size_inch": "16x16x48",
             "price": "7.38",
             "packet_size": "5",
             "price_range": {
@@ -3842,9 +3842,9 @@
         },
         "245": {
             "code": "ADW41",
-            "size_mm": "406 x 305 x 180",
+            "size_mm": "406x305x180",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 7.1",
+            "size_inch": "16x12x7.1",
             "price": "2.22",
             "packet_size": "10",
             "price_range": {
@@ -3858,9 +3858,9 @@
         },
         "246": {
             "code": "ADW27",
-            "size_mm": "406 x 305 x 279",
+            "size_mm": "406x305x279",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 11",
+            "size_inch": "16x12x11",
             "price": "2.34",
             "packet_size": "10",
             "price_range": {
@@ -3874,9 +3874,9 @@
         },
         "247": {
             "code": "ADW42",
-            "size_mm": "406 x 305 x 380",
+            "size_mm": "406x305x380",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 12 x 15",
+            "size_inch": "16x12x15",
             "price": "2.34",
             "packet_size": "10",
             "price_range": {
@@ -3890,9 +3890,9 @@
         },
         "248": {
             "code": "ADW74",
-            "size_mm": "406 x 406 x 305",
+            "size_mm": "406x406x305",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 12",
+            "size_inch": "16x16x12",
             "price": "2.34",
             "packet_size": "10",
             "price_range": {
@@ -3906,9 +3906,9 @@
         },
         "249": {
             "code": "ADW06",
-            "size_mm": "406 x 406 x 406",
+            "size_mm": "406x406x406",
             "delivery": "1-3 Days",
-            "size_inch": "16 x 16 x 16",
+            "size_inch": "16x16x16",
             "price": "3.19",
             "packet_size": "10",
             "price_range": {
@@ -3922,9 +3922,9 @@
         },
         "250": {
             "code": "ADW75",
-            "size_mm": "410 x 270 x 290",
+            "size_mm": "410x270x290",
             "delivery": "1-3 Days",
-            "size_inch": "16.1 x 10.6 x 11.4",
+            "size_inch": "16.1x10.6x11.4",
             "price": "1.97",
             "packet_size": "10",
             "price_range": {
@@ -3938,9 +3938,9 @@
         },
         "251": {
             "code": "ADW76",
-            "size_mm": "410 x 310 x 240",
+            "size_mm": "410x310x240",
             "delivery": "1-3 Days",
-            "size_inch": "16.1 x 12.2 x 9.4",
+            "size_inch": "16.1x12.2x9.4",
             "price": "2.22",
             "packet_size": "10",
             "price_range": {
@@ -3954,9 +3954,9 @@
         },
         "252": {
             "code": "ADW345B",
-            "size_mm": "425 x 325 x 125",
+            "size_mm": "425x325x125",
             "delivery": "4-7 Days",
-            "size_inch": "17 x 13 x 5",
+            "size_inch": "17x13x5",
             "price": "2.15",
             "packet_size": "10",
             "price_range": {
@@ -3970,9 +3970,9 @@
         },
         "253": {
             "code": "ADW254B",
-            "size_mm": "425 x 425 x 275",
+            "size_mm": "425x425x275",
             "delivery": "4-7 Days",
-            "size_inch": "17 x 17 x 11",
+            "size_inch": "17x17x11",
             "price": "3.44",
             "packet_size": "10",
             "price_range": {
@@ -3986,9 +3986,9 @@
         },
         "254": {
             "code": "ADW133",
-            "size_mm": "430 x 290 x 350",
+            "size_mm": "430x290x350",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 11.4 x 13.8",
+            "size_inch": "16.9x11.4x13.8",
             "price": "2.47",
             "packet_size": "10",
             "price_range": {
@@ -4002,9 +4002,9 @@
         },
         "255": {
             "code": "ADW148",
-            "size_mm": "430 x 310 x 150",
+            "size_mm": "430x310x150",
             "delivery": "1-3 Days",
-            "size_inch": "17.2 x 12.4 x 6",
+            "size_inch": "17.2x12.4x6",
             "price": "1.99",
             "packet_size": "10",
             "price_range": {
@@ -4018,9 +4018,9 @@
         },
         "256": {
             "code": "ADW97",
-            "size_mm": "430 x 310 x 250",
+            "size_mm": "430x310x250",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 12.2 x 9.8",
+            "size_inch": "16.9x12.2x9.8",
             "price": "2.00",
             "packet_size": "10",
             "price_range": {
@@ -4034,9 +4034,9 @@
         },
         "257": {
             "code": "ADW134",
-            "size_mm": "430 x 310 x 300",
+            "size_mm": "430x310x300",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 12.2 x 11.8",
+            "size_inch": "16.9x12.2x11.8",
             "price": "2.29",
             "packet_size": "10",
             "price_range": {
@@ -4050,9 +4050,9 @@
         },
         "258": {
             "code": "ADW77",
-            "size_mm": "430 x 350 x 200",
+            "size_mm": "430x350x200",
             "delivery": "1-3 Days",
-            "size_inch": "16.9 x 13.8 x 7.9",
+            "size_inch": "16.9x13.8x7.9",
             "price": "2.28",
             "packet_size": "10",
             "price_range": {
@@ -4066,9 +4066,9 @@
         },
         "259": {
             "code": "ADW253",
-            "size_mm": "430 x 350 x 320",
+            "size_mm": "430x350x320",
             "delivery": "1-3 Days",
-            "size_inch": "17.2 x 14 x 12.8",
+            "size_inch": "17.2x14x12.8",
             "price": "2.92",
             "packet_size": "10",
             "price_range": {
@@ -4082,9 +4082,9 @@
         },
         "260": {
             "code": "ADW28",
-            "size_mm": "432 x 305 x 178",
+            "size_mm": "432x305x178",
             "delivery": "1-3 Days",
-            "size_inch": "17 x 12 x 7",
+            "size_inch": "17x12x7",
             "price": "2.04",
             "packet_size": "10",
             "price_range": {
@@ -4098,25 +4098,25 @@
         },
         "261": {
             "code": "ARMM02",
-            "size_mm": "445 x 445 x 440",
+            "size_mm": "445x445x440",
             "delivery": "1-3 Days",
             "size_inch": null,
-            "price": "3.37",
+            "price": "4.60",
             "packet_size": "10",
             "price_range": {
-                "1-4": "33.69",
-                "5-9": "33.69",
-                "10-24": "33.69",
-                "25-49": "33.69",
-                "50+": "33.69"
+                "1-4": "45.99",
+                "5-9": "41.39",
+                "10-24": "39.09",
+                "25-49": "34.49",
+                "50+": "29.89"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-dw.htm"
         },
         "262": {
             "code": "ADW135",
-            "size_mm": "450 x 280 x 150",
+            "size_mm": "450x280x150",
             "delivery": "1-3 Days",
-            "size_inch": "17.7 x 11 x 5.9",
+            "size_inch": "17.7x11x5.9",
             "price": "1.66",
             "packet_size": "10",
             "price_range": {
@@ -4130,9 +4130,9 @@
         },
         "263": {
             "code": "ADW344B",
-            "size_mm": "450 x 300 x 150",
+            "size_mm": "450x300x150",
             "delivery": "4-7 Days",
-            "size_inch": "18 x 12 x 6",
+            "size_inch": "18x12x6",
             "price": "2.12",
             "packet_size": "10",
             "price_range": {
@@ -4146,9 +4146,9 @@
         },
         "264": {
             "code": "ADW149",
-            "size_mm": "450 x 350 x 300",
+            "size_mm": "450x350x300",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 14 x 12",
+            "size_inch": "18x14x12",
             "price": "2.78",
             "packet_size": "10",
             "price_range": {
@@ -4162,9 +4162,9 @@
         },
         "265": {
             "code": "ASBD454",
-            "size_mm": "450 x 400 x 150",
+            "size_mm": "450x400x150",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 16 x 6",
+            "size_inch": "18x16x6",
             "price": "1.77",
             "packet_size": "10",
             "price_range": {
@@ -4178,9 +4178,9 @@
         },
         "266": {
             "code": "ADW255B",
-            "size_mm": "450 x 400 x 300",
+            "size_mm": "450x400x300",
             "delivery": "4-7 Days",
-            "size_inch": "17.7 x 15.7 x 11.8",
+            "size_inch": "17.7x15.7x11.8",
             "price": "3.59",
             "packet_size": "10",
             "price_range": {
@@ -4194,9 +4194,9 @@
         },
         "267": {
             "code": "ADW29",
-            "size_mm": "457 x 305 x 254",
+            "size_mm": "457x305x254",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 10",
+            "size_inch": "18x12x10",
             "price": "2.42",
             "packet_size": "10",
             "price_range": {
@@ -4210,9 +4210,9 @@
         },
         "268": {
             "code": "ADW07",
-            "size_mm": "457 x 305 x 305",
+            "size_mm": "457x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 12 x 12",
+            "size_inch": "18x12x12",
             "price": "1.82",
             "packet_size": "10",
             "price_range": {
@@ -4226,9 +4226,9 @@
         },
         "269": {
             "code": "ADW91",
-            "size_mm": "457 x 457 x 254",
+            "size_mm": "457x457x254",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 10",
+            "size_inch": "18x18x10",
             "price": "2.80",
             "packet_size": "10",
             "price_range": {
@@ -4242,9 +4242,9 @@
         },
         "270": {
             "code": "ADW08",
-            "size_mm": "457 x 457 x 305",
+            "size_mm": "457x457x305",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 12",
+            "size_inch": "18x18x12",
             "price": "3.14",
             "packet_size": "10",
             "price_range": {
@@ -4258,9 +4258,9 @@
         },
         "271": {
             "code": "ADW92",
-            "size_mm": "457 x 457 x 405",
+            "size_mm": "457x457x405",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 15.9",
+            "size_inch": "18x18x15.9",
             "price": "2.87",
             "packet_size": "10",
             "price_range": {
@@ -4274,9 +4274,9 @@
         },
         "272": {
             "code": "ADW09",
-            "size_mm": "457 x 457 x 457",
+            "size_mm": "457x457x457",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 18",
+            "size_inch": "18x18x18",
             "price": "3.03",
             "packet_size": "10",
             "price_range": {
@@ -4290,9 +4290,9 @@
         },
         "273": {
             "code": "ADW93",
-            "size_mm": "457 x 457 x 508",
+            "size_mm": "457x457x508",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 20",
+            "size_inch": "18x18x20",
             "price": "3.47",
             "packet_size": "10",
             "price_range": {
@@ -4306,9 +4306,9 @@
         },
         "274": {
             "code": "ADW10",
-            "size_mm": "457 x 457 x 610",
+            "size_mm": "457x457x610",
             "delivery": "1-3 Days",
-            "size_inch": "18 x 18 x 24",
+            "size_inch": "18x18x24",
             "price": "4.90",
             "packet_size": "10",
             "price_range": {
@@ -4322,9 +4322,9 @@
         },
         "275": {
             "code": "ADW136",
-            "size_mm": "460 x 260 x 260",
+            "size_mm": "460x260x260",
             "delivery": "1-3 Days",
-            "size_inch": "18.1 x 10.2 x 10.2",
+            "size_inch": "18.1x10.2x10.2",
             "price": "2.32",
             "packet_size": "10",
             "price_range": {
@@ -4338,9 +4338,9 @@
         },
         "276": {
             "code": "ADW150",
-            "size_mm": "460 x 325 x 160",
+            "size_mm": "460x325x160",
             "delivery": "1-3 Days",
-            "size_inch": "18.4 x 13 x 6.4",
+            "size_inch": "18.4x13x6.4",
             "price": "2.61",
             "packet_size": "10",
             "price_range": {
@@ -4354,9 +4354,9 @@
         },
         "277": {
             "code": "ADW151",
-            "size_mm": "475 x 375 x 370",
+            "size_mm": "475x375x370",
             "delivery": "1-3 Days",
-            "size_inch": "19 x 15 x 14.8",
+            "size_inch": "19x15x14.8",
             "price": "3.23",
             "packet_size": "10",
             "price_range": {
@@ -4370,9 +4370,9 @@
         },
         "278": {
             "code": "ADW216B",
-            "size_mm": "475 x 425 x 275",
+            "size_mm": "475x425x275",
             "delivery": "4-7 Days",
-            "size_inch": "19 x 17 x 11",
+            "size_inch": "19x17x11",
             "price": "2.79",
             "packet_size": "10",
             "price_range": {
@@ -4386,9 +4386,9 @@
         },
         "279": {
             "code": "ADW118",
-            "size_mm": "475 x 475 x 305",
+            "size_mm": "475x475x305",
             "delivery": "1-3 Days",
-            "size_inch": "18.7 x 18.7 x 12",
+            "size_inch": "18.7x18.7x12",
             "price": "3.10",
             "packet_size": "10",
             "price_range": {
@@ -4402,9 +4402,9 @@
         },
         "280": {
             "code": "ADW18",
-            "size_mm": "480 x 280 x 330",
+            "size_mm": "480x280x330",
             "delivery": "1-3 Days",
-            "size_inch": "18.9 x 11 x 13",
+            "size_inch": "18.9x11x13",
             "price": "2.84",
             "packet_size": "10",
             "price_range": {
@@ -4418,9 +4418,9 @@
         },
         "281": {
             "code": "ADW342B",
-            "size_mm": "500 x 250 x 200",
+            "size_mm": "500x250x200",
             "delivery": "10-15 Days",
-            "size_inch": "20 x 10 x 8",
+            "size_inch": "20x10x8",
             "price": "2.36",
             "packet_size": "10",
             "price_range": {
@@ -4434,9 +4434,9 @@
         },
         "282": {
             "code": "ASBD503",
-            "size_mm": "500 x 300 x 150",
+            "size_mm": "500x300x150",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 12 x 6",
+            "size_inch": "20x12x6",
             "price": "1.81",
             "packet_size": "10",
             "price_range": {
@@ -4450,9 +4450,9 @@
         },
         "283": {
             "code": "ADW78",
-            "size_mm": "500 x 300 x 200",
+            "size_mm": "500x300x200",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 11.8 x 7.9",
+            "size_inch": "19.7x11.8x7.9",
             "price": "2.38",
             "packet_size": "10",
             "price_range": {
@@ -4466,9 +4466,9 @@
         },
         "284": {
             "code": "ADW137",
-            "size_mm": "500 x 330 x 250",
+            "size_mm": "500x330x250",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 13 x 9.8",
+            "size_inch": "19.7x13x9.8",
             "price": "2.72",
             "packet_size": "10",
             "price_range": {
@@ -4482,9 +4482,9 @@
         },
         "285": {
             "code": "ADW152",
-            "size_mm": "500 x 370 x 310",
+            "size_mm": "500x370x310",
             "delivery": "4-7 Days",
-            "size_inch": "20 x 14.8 x 12.4",
+            "size_inch": "20x14.8x12.4",
             "price": "3.13",
             "packet_size": "10",
             "price_range": {
@@ -4498,9 +4498,9 @@
         },
         "286": {
             "code": "ASBD504",
-            "size_mm": "500 x 400 x 150",
+            "size_mm": "500x400x150",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 16 x 6",
+            "size_inch": "20x16x6",
             "price": "2.35",
             "packet_size": "10",
             "price_range": {
@@ -4514,9 +4514,9 @@
         },
         "287": {
             "code": "ADW214B",
-            "size_mm": "500 x 400 x 300",
+            "size_mm": "500x400x300",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 16 x 12",
+            "size_inch": "20x16x12",
             "price": "2.90",
             "packet_size": "10",
             "price_range": {
@@ -4530,9 +4530,9 @@
         },
         "288": {
             "code": "ADW79",
-            "size_mm": "500 x 400 x 350",
+            "size_mm": "500x400x350",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 15.7 x 13.8",
+            "size_inch": "19.7x15.7x13.8",
             "price": "3.14",
             "packet_size": "10",
             "price_range": {
@@ -4546,9 +4546,9 @@
         },
         "289": {
             "code": "ADW119",
-            "size_mm": "500 x 415 x 250",
+            "size_mm": "500x415x250",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 16.3 x 9.8",
+            "size_inch": "19.7x16.3x9.8",
             "price": "2.85",
             "packet_size": "10",
             "price_range": {
@@ -4562,25 +4562,25 @@
         },
         "290": {
             "code": "ADW120",
-            "size_mm": "500 x 415 x 440",
+            "size_mm": "500x415x440",
             "delivery": "4-7 Days",
-            "size_inch": "19.7 x 16.3 x 17.3",
+            "size_inch": "19.7x16.3x17.3",
             "price": "3.15",
             "packet_size": "10",
             "price_range": {
                 "1-4": "48.40",
-                "5-9": "48.40",
-                "10-24": "48.40",
-                "25-49": "48.40",
-                "50+": "48.40"
+                "5-9": "43.56",
+                "10-24": "41.14",
+                "25-49": "36.30",
+                "50+": "31.46"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-dw.htm"
         },
         "291": {
             "code": "ADW184B",
-            "size_mm": "500 x 500 x 100",
+            "size_mm": "500x500x100",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 20 x 4",
+            "size_inch": "20x20x4",
             "price": "3.55",
             "packet_size": "10",
             "price_range": {
@@ -4594,9 +4594,9 @@
         },
         "292": {
             "code": "ADW19",
-            "size_mm": "500 x 500 x 200",
+            "size_mm": "500x500x200",
             "delivery": "1-3 Days",
-            "size_inch": "19.7 x 19.7 x 7.9",
+            "size_inch": "19.7x19.7x7.9",
             "price": "3.66",
             "packet_size": "10",
             "price_range": {
@@ -4610,9 +4610,9 @@
         },
         "293": {
             "code": "ADW51B",
-            "size_mm": "500 x 500 x 300",
+            "size_mm": "500x500x300",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 20 x 12",
+            "size_inch": "20x20x12",
             "price": "4.06",
             "packet_size": "10",
             "price_range": {
@@ -4626,9 +4626,9 @@
         },
         "294": {
             "code": "ADW31",
-            "size_mm": "508 x 305 x 305",
+            "size_mm": "508x305x305",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 12 x 12",
+            "size_inch": "20x12x12",
             "price": "2.56",
             "packet_size": "10",
             "price_range": {
@@ -4642,9 +4642,9 @@
         },
         "295": {
             "code": "ADW43",
-            "size_mm": "508 x 406 x 254",
+            "size_mm": "508x406x254",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 16 x 10",
+            "size_inch": "20x16x10",
             "price": "2.83",
             "packet_size": "10",
             "price_range": {
@@ -4658,9 +4658,9 @@
         },
         "296": {
             "code": "ADW44",
-            "size_mm": "508 x 406 x 406",
+            "size_mm": "508x406x406",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 16 x 16",
+            "size_inch": "20x16x16",
             "price": "3.44",
             "packet_size": "10",
             "price_range": {
@@ -4674,9 +4674,9 @@
         },
         "297": {
             "code": "ADW11",
-            "size_mm": "508 x 508 x 508",
+            "size_mm": "508x508x508",
             "delivery": "1-3 Days",
-            "size_inch": "20 x 20 x 20",
+            "size_inch": "20x20x20",
             "price": "3.77",
             "packet_size": "10",
             "price_range": {
@@ -4690,9 +4690,9 @@
         },
         "298": {
             "code": "ADW341B",
-            "size_mm": "525 x 225 x 225",
+            "size_mm": "525x225x225",
             "delivery": "4-7 Days",
-            "size_inch": "21 x 9 x 9",
+            "size_inch": "21x9x9",
             "price": "2.44",
             "packet_size": "10",
             "price_range": {
@@ -4706,9 +4706,9 @@
         },
         "299": {
             "code": "ADW185B",
-            "size_mm": "525 x 475 x 125",
+            "size_mm": "525x475x125",
             "delivery": "4-7 Days",
-            "size_inch": "21 x 19 x 5",
+            "size_inch": "21x19x5",
             "price": "3.34",
             "packet_size": "10",
             "price_range": {
@@ -4722,9 +4722,9 @@
         },
         "300": {
             "code": "ADW45",
-            "size_mm": "533 x 355 x 229",
+            "size_mm": "533x355x229",
             "delivery": "1-3 Days",
-            "size_inch": "21 x 14 x 9",
+            "size_inch": "21x14x9",
             "price": "3.23",
             "packet_size": "10",
             "price_range": {
@@ -4738,9 +4738,9 @@
         },
         "301": {
             "code": "ADW46",
-            "size_mm": "533 x 355 x 355",
+            "size_mm": "533x355x355",
             "delivery": "1-3 Days",
-            "size_inch": "21 x 14 x 14",
+            "size_inch": "21x14x14",
             "price": "3.43",
             "packet_size": "10",
             "price_range": {
@@ -4754,9 +4754,9 @@
         },
         "302": {
             "code": "ADW121",
-            "size_mm": "535 x 535 x 280",
+            "size_mm": "535x535x280",
             "delivery": "1-3 Days",
-            "size_inch": "21.1 x 21.1 x 11",
+            "size_inch": "21.1x21.1x11",
             "price": "3.56",
             "packet_size": "10",
             "price_range": {
@@ -4770,9 +4770,9 @@
         },
         "303": {
             "code": "ADW80",
-            "size_mm": "540 x 340 x 320",
+            "size_mm": "540x340x320",
             "delivery": "4-7 Days",
-            "size_inch": "21.3 x 13.4 x 12.6",
+            "size_inch": "21.3x13.4x12.6",
             "price": "3.31",
             "packet_size": "10",
             "price_range": {
@@ -4786,9 +4786,9 @@
         },
         "304": {
             "code": "ADW98",
-            "size_mm": "540 x 440 x 450",
+            "size_mm": "540x440x450",
             "delivery": "1-3 Days",
-            "size_inch": "21.3 x 17.3 x 17.7",
+            "size_inch": "21.3x17.3x17.7",
             "price": "4.31",
             "packet_size": "10",
             "price_range": {
@@ -4802,9 +4802,9 @@
         },
         "305": {
             "code": "ADW153",
-            "size_mm": "550 x 350 x 280",
+            "size_mm": "550x350x280",
             "delivery": "4-7 Days",
-            "size_inch": "22 x 14 x 11.2",
+            "size_inch": "22x14x11.2",
             "price": "3.64",
             "packet_size": "10",
             "price_range": {
@@ -4818,9 +4818,9 @@
         },
         "306": {
             "code": "ADW218B",
-            "size_mm": "550 x 350 x 350",
+            "size_mm": "550x350x350",
             "delivery": "4-7 Days",
-            "size_inch": "22 x 14 x 14",
+            "size_inch": "22x14x14",
             "price": "4.00",
             "packet_size": "10",
             "price_range": {
@@ -4834,9 +4834,9 @@
         },
         "307": {
             "code": "ADW186B",
-            "size_mm": "550 x 450 x 150",
+            "size_mm": "550x450x150",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 18 x 6",
+            "size_inch": "22x18x6",
             "price": "3.62",
             "packet_size": "10",
             "price_range": {
@@ -4850,9 +4850,9 @@
         },
         "308": {
             "code": "ADW154B",
-            "size_mm": "550 x 450 x 350",
+            "size_mm": "550x450x350",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 18 x 14",
+            "size_inch": "22x18x14",
             "price": "3.91",
             "packet_size": "10",
             "price_range": {
@@ -4866,9 +4866,9 @@
         },
         "309": {
             "code": "ADW229B",
-            "size_mm": "550 x 550 x 300",
+            "size_mm": "550x550x300",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 22 x 12",
+            "size_inch": "22x22x12",
             "price": "4.31",
             "packet_size": "10",
             "price_range": {
@@ -4882,9 +4882,9 @@
         },
         "310": {
             "code": "ADW138",
-            "size_mm": "550 x 550 x 500",
+            "size_mm": "550x550x500",
             "delivery": "1-3 Days",
-            "size_inch": "21.7 x 21.7 x 19.7",
+            "size_inch": "21.7x21.7x19.7",
             "price": "6.67",
             "packet_size": "10",
             "price_range": {
@@ -4898,9 +4898,9 @@
         },
         "311": {
             "code": "ADW12",
-            "size_mm": "559 x 355 x 254",
+            "size_mm": "559x355x254",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 14 x 10",
+            "size_inch": "22x14x10",
             "price": "2.62",
             "packet_size": "10",
             "price_range": {
@@ -4914,9 +4914,9 @@
         },
         "312": {
             "code": "ADW94",
-            "size_mm": "559 x 559 x 559",
+            "size_mm": "559x559x559",
             "delivery": "1-3 Days",
-            "size_inch": "22 x 22 x 22",
+            "size_inch": "22x22x22",
             "price": "5.61",
             "packet_size": "10",
             "price_range": {
@@ -4930,9 +4930,9 @@
         },
         "313": {
             "code": "ADW81",
-            "size_mm": "570 x 375 x 345",
+            "size_mm": "570x375x345",
             "delivery": "1-3 Days",
-            "size_inch": "22.4 x 14.8 x 13.6",
+            "size_inch": "22.4x14.8x13.6",
             "price": "3.82",
             "packet_size": "10",
             "price_range": {
@@ -4946,9 +4946,9 @@
         },
         "314": {
             "code": "ADW187B",
-            "size_mm": "575 x 425 x 175",
+            "size_mm": "575x425x175",
             "delivery": "4-7 Days",
-            "size_inch": "23 x 17 x 7",
+            "size_inch": "23x17x7",
             "price": "3.59",
             "packet_size": "10",
             "price_range": {
@@ -4962,9 +4962,9 @@
         },
         "315": {
             "code": "ADW201B",
-            "size_mm": "575 x 425 x 375",
+            "size_mm": "575x425x375",
             "delivery": "4-7 Days",
-            "size_inch": "23 x 17 x 15",
+            "size_inch": "23x17x15",
             "price": "4.37",
             "packet_size": "10",
             "price_range": {
@@ -4978,9 +4978,9 @@
         },
         "316": {
             "code": "ADW99",
-            "size_mm": "580 x 380 x 380",
+            "size_mm": "580x380x380",
             "delivery": "1-3 Days",
-            "size_inch": "22.8 x 15 x 15",
+            "size_inch": "22.8x15x15",
             "price": "4.22",
             "packet_size": "10",
             "price_range": {
@@ -4994,9 +4994,9 @@
         },
         "317": {
             "code": "ADW100",
-            "size_mm": "580 x 480 x 400",
+            "size_mm": "580x480x400",
             "delivery": "1-3 Days",
-            "size_inch": "22.8 x 18.9 x 15.7",
+            "size_inch": "22.8x18.9x15.7",
             "price": "4.35",
             "packet_size": "10",
             "price_range": {
@@ -5010,9 +5010,9 @@
         },
         "318": {
             "code": "ADW157",
-            "size_mm": "580 x 580 x 480",
+            "size_mm": "580x580x480",
             "delivery": "1-3 Days",
-            "size_inch": "23.2 x 23.2 x 19.2",
+            "size_inch": "23.2x23.2x19.2",
             "price": "6.21",
             "packet_size": "10",
             "price_range": {
@@ -5026,7 +5026,7 @@
         },
         "319": {
             "code": "ADW158",
-            "size_mm": "590 x 390 x 565",
+            "size_mm": "590x390x565",
             "delivery": "10-15 Days",
             "size_inch": null,
             "price": "5.17",
@@ -5042,25 +5042,25 @@
         },
         "320": {
             "code": "ARMM01",
-            "size_mm": "595 x 445 x 440",
+            "size_mm": "595x445x440",
             "delivery": "1-3 Days",
             "size_inch": null,
-            "price": "4.20",
+            "price": "5.39",
             "packet_size": "10",
             "price_range": {
-                "1-4": "42.00",
-                "5-9": "42.00",
-                "10-24": "42.00",
-                "25-49": "42.00",
-                "50+": "42.00"
+                "1-4": "53.89",
+                "5-9": "48.50",
+                "10-24": "45.81",
+                "25-49": "40.42",
+                "50+": "35.03"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-dw.htm"
         },
         "321": {
             "code": "ADW82",
-            "size_mm": "600 x 300 x 300",
+            "size_mm": "600x300x300",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 11.8 x 11.8",
+            "size_inch": "23.6x11.8x11.8",
             "price": "3.51",
             "packet_size": "10",
             "price_range": {
@@ -5074,9 +5074,9 @@
         },
         "322": {
             "code": "ADW220B",
-            "size_mm": "600 x 300 x 400",
+            "size_mm": "600x300x400",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 12 x 16",
+            "size_inch": "24x12x16",
             "price": "3.71",
             "packet_size": "10",
             "price_range": {
@@ -5090,9 +5090,9 @@
         },
         "323": {
             "code": "ADW160",
-            "size_mm": "600 x 350 x 300",
+            "size_mm": "600x350x300",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 14 x 12",
+            "size_inch": "24x14x12",
             "price": "3.69",
             "packet_size": "10",
             "price_range": {
@@ -5106,9 +5106,9 @@
         },
         "324": {
             "code": "ASBD604",
-            "size_mm": "600 x 400 x 100",
+            "size_mm": "600x400x100",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 4",
+            "size_inch": "24x16x4",
             "price": "1.75",
             "packet_size": "10",
             "price_range": {
@@ -5122,9 +5122,9 @@
         },
         "325": {
             "code": "ADW53B",
-            "size_mm": "600 x 400 x 200",
+            "size_mm": "600x400x200",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 8",
+            "size_inch": "24x16x8",
             "price": "3.11",
             "packet_size": "10",
             "price_range": {
@@ -5138,9 +5138,9 @@
         },
         "326": {
             "code": "ADW161",
-            "size_mm": "600 x 400 x 250",
+            "size_mm": "600x400x250",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 10",
+            "size_inch": "24x16x10",
             "price": "3.39",
             "packet_size": "10",
             "price_range": {
@@ -5154,9 +5154,9 @@
         },
         "327": {
             "code": "ADW162B",
-            "size_mm": "600 x 400 x 400",
+            "size_mm": "600x400x400",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 16",
+            "size_inch": "24x16x16",
             "price": "3.50",
             "packet_size": "10",
             "price_range": {
@@ -5170,9 +5170,9 @@
         },
         "328": {
             "code": "ADW231B",
-            "size_mm": "600 x 500 x 350",
+            "size_mm": "600x500x350",
             "delivery": "4-7 Days",
-            "size_inch": "24 x 20 x 14",
+            "size_inch": "24x20x14",
             "price": "4.47",
             "packet_size": "10",
             "price_range": {
@@ -5186,9 +5186,9 @@
         },
         "329": {
             "code": "ADW54",
-            "size_mm": "600 x 600 x 300",
+            "size_mm": "600x600x300",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 23.6 x 11.8",
+            "size_inch": "23.6x23.6x11.8",
             "price": "5.01",
             "packet_size": "10",
             "price_range": {
@@ -5202,9 +5202,9 @@
         },
         "330": {
             "code": "ADW163",
-            "size_mm": "600 x 600 x 400",
+            "size_mm": "600x600x400",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 24 x 16",
+            "size_inch": "24x24x16",
             "price": "5.39",
             "packet_size": "10",
             "price_range": {
@@ -5218,9 +5218,9 @@
         },
         "331": {
             "code": "ADW83",
-            "size_mm": "600 x 600 x 500",
+            "size_mm": "600x600x500",
             "delivery": "1-3 Days",
-            "size_inch": "23.6 x 23.6 x 19.7",
+            "size_inch": "23.6x23.6x19.7",
             "price": "5.67",
             "packet_size": "10",
             "price_range": {
@@ -5234,9 +5234,9 @@
         },
         "332": {
             "code": "ADW84",
-            "size_mm": "610 x 254 x 330",
+            "size_mm": "610x254x330",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 10 x 13",
+            "size_inch": "24x10x13",
             "price": "1.94",
             "packet_size": "10",
             "price_range": {
@@ -5250,9 +5250,9 @@
         },
         "333": {
             "code": "ADW47",
-            "size_mm": "610 x 406 x 305",
+            "size_mm": "610x406x305",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 12",
+            "size_inch": "24x16x12",
             "price": "3.54",
             "packet_size": "10",
             "price_range": {
@@ -5266,9 +5266,9 @@
         },
         "334": {
             "code": "ADW33",
-            "size_mm": "610 x 406 x 406",
+            "size_mm": "610x406x406",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 16 x 16",
+            "size_inch": "24x16x16",
             "price": "3.62",
             "packet_size": "10",
             "price_range": {
@@ -5282,9 +5282,9 @@
         },
         "335": {
             "code": "ADW080/Q",
-            "size_mm": "610 x 457 x 305",
+            "size_mm": "610x457x305",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 18 x 12",
+            "size_inch": "24x18x12",
             "price": "4.00",
             "packet_size": "10",
             "price_range": {
@@ -5298,9 +5298,9 @@
         },
         "336": {
             "code": "ADW34",
-            "size_mm": "610 x 457 x 457",
+            "size_mm": "610x457x457",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 18 x 18",
+            "size_inch": "24x18x18",
             "price": "4.38",
             "packet_size": "10",
             "price_range": {
@@ -5314,9 +5314,9 @@
         },
         "337": {
             "code": "ADW48",
-            "size_mm": "610 x 508 x 406",
+            "size_mm": "610x508x406",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 20 x 16",
+            "size_inch": "24x20x16",
             "price": "4.66",
             "packet_size": "10",
             "price_range": {
@@ -5330,9 +5330,9 @@
         },
         "338": {
             "code": "ADW95",
-            "size_mm": "610 x 610 x 457",
+            "size_mm": "610x610x457",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 24 x 18",
+            "size_inch": "24x24x18",
             "price": "5.91",
             "packet_size": "10",
             "price_range": {
@@ -5346,9 +5346,9 @@
         },
         "339": {
             "code": "ADW14",
-            "size_mm": "610 x 610 x 610",
+            "size_mm": "610x610x610",
             "delivery": "1-3 Days",
-            "size_inch": "24 x 24 x 24",
+            "size_inch": "24x24x24",
             "price": "6.12",
             "packet_size": "10",
             "price_range": {
@@ -5362,9 +5362,9 @@
         },
         "340": {
             "code": "ADW188B",
-            "size_mm": "625 x 375 x 225",
+            "size_mm": "625x375x225",
             "delivery": "4-7 Days",
-            "size_inch": "25 x 15 x 9",
+            "size_inch": "25x15x9",
             "price": "3.73",
             "packet_size": "10",
             "price_range": {
@@ -5378,9 +5378,9 @@
         },
         "341": {
             "code": "ADW263B",
-            "size_mm": "650 x 200 x 500",
+            "size_mm": "650x200x500",
             "delivery": "4-7 Days",
-            "size_inch": "25.6 x 7.9 x 19.7",
+            "size_inch": "25.6x7.9x19.7",
             "price": "3.25",
             "packet_size": "10",
             "price_range": {
@@ -5394,9 +5394,9 @@
         },
         "342": {
             "code": "ADW65",
-            "size_mm": "650 x 450 x 450",
+            "size_mm": "650x450x450",
             "delivery": "1-3 Days",
-            "size_inch": "25.6 x 17.7 x 17.7",
+            "size_inch": "25.6x17.7x17.7",
             "price": "4.61",
             "packet_size": "10",
             "price_range": {
@@ -5410,9 +5410,9 @@
         },
         "343": {
             "code": "ADW55",
-            "size_mm": "650 x 450 x 500",
+            "size_mm": "650x450x500",
             "delivery": "4-7 Days",
-            "size_inch": "25.6 x 17.7 x 19.7",
+            "size_inch": "25.6x17.7x19.7",
             "price": "4.72",
             "packet_size": "10",
             "price_range": {
@@ -5426,9 +5426,9 @@
         },
         "344": {
             "code": "ADWLG03",
-            "size_mm": "660 x 510 x 150",
+            "size_mm": "660x510x150",
             "delivery": "4-7 Days",
-            "size_inch": "26 x 20 x 6",
+            "size_inch": "26x20x6",
             "price": "5.98",
             "packet_size": "10",
             "price_range": {
@@ -5442,9 +5442,9 @@
         },
         "345": {
             "code": "ADWLG04",
-            "size_mm": "660 x 510 x 250",
+            "size_mm": "660x510x250",
             "delivery": "4-7 Days",
-            "size_inch": "26 x 20 x 10",
+            "size_inch": "26x20x10",
             "price": "6.22",
             "packet_size": "10",
             "price_range": {
@@ -5458,9 +5458,9 @@
         },
         "346": {
             "code": "ADW190B",
-            "size_mm": "675 x 325 x 275",
+            "size_mm": "675x325x275",
             "delivery": "4-7 Days",
-            "size_inch": "27 x 13 x 11",
+            "size_inch": "27x13x11",
             "price": "3.69",
             "packet_size": "10",
             "price_range": {
@@ -5474,9 +5474,9 @@
         },
         "347": {
             "code": "ADW116",
-            "size_mm": "684 x 484 x 575",
+            "size_mm": "684x484x575",
             "delivery": "4-7 Days",
-            "size_inch": "26.9 x 19.1 x 22.6",
+            "size_inch": "26.9x19.1x22.6",
             "price": "4.25",
             "packet_size": "10",
             "price_range": {
@@ -5490,9 +5490,9 @@
         },
         "348": {
             "code": "ADW265B",
-            "size_mm": "700 x 150 x 500",
+            "size_mm": "700x150x500",
             "delivery": "1-3 Days",
-            "size_inch": "27.6 x 5.9 x 19.7",
+            "size_inch": "27.6x5.9x19.7",
             "price": "3.42",
             "packet_size": "10",
             "price_range": {
@@ -5506,9 +5506,9 @@
         },
         "349": {
             "code": "ADW86",
-            "size_mm": "700 x 350 x 300",
+            "size_mm": "700x350x300",
             "delivery": "4-7 Days",
-            "size_inch": "27.6 x 13.8 x 11.8",
+            "size_inch": "27.6x13.8x11.8",
             "price": "4.41",
             "packet_size": "10",
             "price_range": {
@@ -5522,9 +5522,9 @@
         },
         "350": {
             "code": "ADW56",
-            "size_mm": "700 x 500 x 300",
+            "size_mm": "700x500x300",
             "delivery": "1-3 Days",
-            "size_inch": "27.6 x 19.7 x 11.8",
+            "size_inch": "27.6x19.7x11.8",
             "price": "4.97",
             "packet_size": "10",
             "price_range": {
@@ -5538,9 +5538,9 @@
         },
         "351": {
             "code": "ADW104",
-            "size_mm": "700 x 500 x 500",
+            "size_mm": "700x500x500",
             "delivery": "4-7 Days",
-            "size_inch": "27.6 x 19.7 x 19.7",
+            "size_inch": "27.6x19.7x19.7",
             "price": "6.15",
             "packet_size": "10",
             "price_range": {
@@ -5554,9 +5554,9 @@
         },
         "352": {
             "code": "ADW57",
-            "size_mm": "700 x 700 x 700",
+            "size_mm": "700x700x700",
             "delivery": "1-3 Days",
-            "size_inch": "27.6 x 27.6 x 27.6",
+            "size_inch": "27.6x27.6x27.6",
             "price": "8.25",
             "packet_size": "5",
             "price_range": {
@@ -5570,9 +5570,9 @@
         },
         "353": {
             "code": "ADW206B",
-            "size_mm": "725 x 275 x 525",
+            "size_mm": "725x275x525",
             "delivery": "4-7 Days",
-            "size_inch": "29 x 11 x 21",
+            "size_inch": "29x11x21",
             "price": "3.86",
             "packet_size": "10",
             "price_range": {
@@ -5586,9 +5586,9 @@
         },
         "354": {
             "code": "ADW139",
-            "size_mm": "750 x 500 x 500",
+            "size_mm": "750x500x500",
             "delivery": "1-3 Days",
-            "size_inch": "29.5 x 19.7 x 19.7",
+            "size_inch": "29.5x19.7x19.7",
             "price": "6.15",
             "packet_size": "10",
             "price_range": {
@@ -5602,9 +5602,9 @@
         },
         "355": {
             "code": "ADW50",
-            "size_mm": "762 x 457 x 457",
+            "size_mm": "762x457x457",
             "delivery": "1-3 Days",
-            "size_inch": "30 x 18 x 18",
+            "size_inch": "30x18x18",
             "price": "6.10",
             "packet_size": "10",
             "price_range": {
@@ -5618,9 +5618,9 @@
         },
         "356": {
             "code": "ADW15",
-            "size_mm": "762 x 508 x 508",
+            "size_mm": "762x508x508",
             "delivery": "1-3 Days",
-            "size_inch": "30 x 20 x 20",
+            "size_inch": "30x20x20",
             "price": "6.15",
             "packet_size": "10",
             "price_range": {
@@ -5634,9 +5634,9 @@
         },
         "357": {
             "code": "ADW122",
-            "size_mm": "762 x 762 x 264",
+            "size_mm": "762x762x264",
             "delivery": "1-3 Days",
-            "size_inch": "30 x 30 x 10.4",
+            "size_inch": "30x30x10.4",
             "price": "5.57",
             "packet_size": "10",
             "price_range": {
@@ -5650,9 +5650,9 @@
         },
         "358": {
             "code": "ADW194B",
-            "size_mm": "775 x 225 x 375",
+            "size_mm": "775x225x375",
             "delivery": "4-7 Days",
-            "size_inch": "31 x 9 x 15",
+            "size_inch": "31x9x15",
             "price": "3.74",
             "packet_size": "10",
             "price_range": {
@@ -5666,9 +5666,9 @@
         },
         "359": {
             "code": "ADW105",
-            "size_mm": "780 x 380 x 300",
+            "size_mm": "780x380x300",
             "delivery": "4-7 Days",
-            "size_inch": "30.7 x 15 x 11.8",
+            "size_inch": "30.7x15x11.8",
             "price": "4.49",
             "packet_size": "10",
             "price_range": {
@@ -5682,9 +5682,9 @@
         },
         "360": {
             "code": "ADW58",
-            "size_mm": "780 x 580 x 600",
+            "size_mm": "780x580x600",
             "delivery": "4-7 Days",
-            "size_inch": "30.7 x 22.8 x 23.6",
+            "size_inch": "30.7x22.8x23.6",
             "price": "8.81",
             "packet_size": "5",
             "price_range": {
@@ -5698,9 +5698,9 @@
         },
         "361": {
             "code": "ADW195B",
-            "size_mm": "800 x 200 x 400",
+            "size_mm": "800x200x400",
             "delivery": "4-7 Days",
-            "size_inch": "32 x 8 x 16",
+            "size_inch": "32x8x16",
             "price": "3.62",
             "packet_size": "10",
             "price_range": {
@@ -5714,9 +5714,9 @@
         },
         "362": {
             "code": "ADW209B",
-            "size_mm": "800 x 200 x 600",
+            "size_mm": "800x200x600",
             "delivery": "4-7 Days",
-            "size_inch": "32 x 8 x 24",
+            "size_inch": "32x8x24",
             "price": "4.15",
             "packet_size": "10",
             "price_range": {
@@ -5730,9 +5730,9 @@
         },
         "363": {
             "code": "ADW179B",
-            "size_mm": "800 x 200 x 800",
+            "size_mm": "800x200x800",
             "delivery": "4-7 Days",
-            "size_inch": "32 x 8 x 32",
+            "size_inch": "32x8x32",
             "price": "4.85",
             "packet_size": "10",
             "price_range": {
@@ -5746,9 +5746,9 @@
         },
         "364": {
             "code": "ADW107",
-            "size_mm": "800 x 500 x 300",
+            "size_mm": "800x500x300",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 19.7 x 11.8",
+            "size_inch": "31.5x19.7x11.8",
             "price": "5.19",
             "packet_size": "10",
             "price_range": {
@@ -5762,9 +5762,9 @@
         },
         "365": {
             "code": "ADW88",
-            "size_mm": "800 x 500 x 500",
+            "size_mm": "800x500x500",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 19.7 x 19.7",
+            "size_inch": "31.5x19.7x19.7",
             "price": "5.83",
             "packet_size": "10",
             "price_range": {
@@ -5778,9 +5778,9 @@
         },
         "366": {
             "code": "ADW59",
-            "size_mm": "800 x 600 x 400",
+            "size_mm": "800x600x400",
             "delivery": "1-3 Days",
-            "size_inch": "31.5 x 23.6 x 15.7",
+            "size_inch": "31.5x23.6x15.7",
             "price": "7.38",
             "packet_size": "5",
             "price_range": {
@@ -5794,9 +5794,9 @@
         },
         "367": {
             "code": "ADW109",
-            "size_mm": "800 x 600 x 500",
+            "size_mm": "800x600x500",
             "delivery": "4-7 Days",
-            "size_inch": "31.5 x 23.6 x 19.7",
+            "size_inch": "31.5x23.6x19.7",
             "price": "9.65",
             "packet_size": "5",
             "price_range": {
@@ -5810,9 +5810,9 @@
         },
         "368": {
             "code": "ADW167",
-            "size_mm": "800 x 600 x 580",
+            "size_mm": "800x600x580",
             "delivery": "1-3 Days",
-            "size_inch": "32 x 24 x 23.2",
+            "size_inch": "32x24x23.2",
             "price": "10.14",
             "packet_size": "5",
             "price_range": {
@@ -5826,9 +5826,9 @@
         },
         "369": {
             "code": "ADW239B",
-            "size_mm": "825 x 275 x 575",
+            "size_mm": "825x275x575",
             "delivery": "4-7 Days",
-            "size_inch": "33 x 11 x 23",
+            "size_inch": "33x11x23",
             "price": "4.53",
             "packet_size": "10",
             "price_range": {
@@ -5842,9 +5842,9 @@
         },
         "370": {
             "code": "ADWLG14",
-            "size_mm": "915 x 510 x 300",
+            "size_mm": "915x510x300",
             "delivery": "4-7 Days",
-            "size_inch": "36 x 20 x 12",
+            "size_inch": "36x20x12",
             "price": "8.65",
             "packet_size": "10",
             "price_range": {
@@ -5858,9 +5858,9 @@
         },
         "371": {
             "code": "ADW243B",
-            "size_mm": "925 x 175 x 675",
+            "size_mm": "925x175x675",
             "delivery": "4-7 Days",
-            "size_inch": "37 x 7 x 27",
+            "size_inch": "37x7x27",
             "price": "4.53",
             "packet_size": "10",
             "price_range": {
@@ -5874,9 +5874,9 @@
         },
         "372": {
             "code": "ADW89",
-            "size_mm": "1000 x 500 x 500",
+            "size_mm": "1000x500x500",
             "delivery": "1-3 Days",
-            "size_inch": "39.4 x 19.7 x 19.7",
+            "size_inch": "39.4x19.7x19.7",
             "price": "10.65",
             "packet_size": "5",
             "price_range": {
@@ -5890,9 +5890,9 @@
         },
         "373": {
             "code": "ADW111",
-            "size_mm": "1000 x 700 x 500",
+            "size_mm": "1000x700x500",
             "delivery": "1-3 Days",
-            "size_inch": "39.4 x 27.6 x 19.7",
+            "size_inch": "39.4x27.6x19.7",
             "price": "12.10",
             "packet_size": "5",
             "price_range": {
@@ -5906,9 +5906,9 @@
         },
         "374": {
             "code": "ADW61",
-            "size_mm": "1180 x 780 x 800",
+            "size_mm": "1180x780x800",
             "delivery": "1-3 Days",
-            "size_inch": "46.5 x 30.7 x 31.5",
+            "size_inch": "46.5x30.7x31.5",
             "price": "14.69",
             "packet_size": "5",
             "price_range": {
@@ -5922,149 +5922,149 @@
         },
         "375": {
             "code": "ATW00",
-            "size_mm": "395 x 295 x 240",
+            "size_mm": "395x295x240",
             "delivery": null,
             "size_inch": null,
-            "price": "6.24",
+            "price": "7.03",
             "packet_size": "5",
             "price_range": {
-                "1-9": "36.69",
-                "10-24": "36.69",
-                "25+": "36.69"
+                "1-9": "41.35",
+                "10-24": "41.35",
+                "25+": "41.35"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "376": {
             "code": "ATW05",
-            "size_mm": "461 x 350 x 308",
+            "size_mm": "461x350x308",
             "delivery": null,
             "size_inch": null,
-            "price": "8.07",
+            "price": "10.73",
             "packet_size": "5",
             "price_range": {
-                "1-9": "55.38",
-                "10-24": "55.38",
-                "25+": "55.38"
+                "1-9": "63.09",
+                "10-24": "63.09",
+                "25+": "63.09"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "377": {
             "code": "ATW15",
-            "size_mm": "540 x 390 x 370",
+            "size_mm": "540x390x370",
             "delivery": null,
             "size_inch": null,
-            "price": "12.27",
+            "price": "13.49",
             "packet_size": "5",
             "price_range": {
-                "1-9": "72.19",
-                "10-24": "72.19",
-                "25+": "72.19"
+                "1-9": "79.35",
+                "10-24": "79.35",
+                "25+": "79.35"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "378": {
             "code": "ATW20",
-            "size_mm": "570 x 370 x 360",
+            "size_mm": "570x370x360",
             "delivery": null,
             "size_inch": null,
-            "price": "12.27",
+            "price": "13.90",
             "packet_size": "5",
             "price_range": {
-                "1-9": "72.19",
-                "10-24": "72.19",
-                "25+": "72.19"
+                "1-9": "81.79",
+                "10-24": "81.79",
+                "25+": "81.79"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "379": {
             "code": "ATW25",
-            "size_mm": "570 x 470 x 490",
+            "size_mm": "570x470x490",
             "delivery": null,
             "size_inch": null,
-            "price": "16.71",
+            "price": "18.70",
             "packet_size": "5",
             "price_range": {
-                "1-9": "98.29",
-                "10-24": "98.29",
-                "25+": "98.29"
+                "1-9": "109.99",
+                "10-24": "109.99",
+                "25+": "109.99"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "380": {
             "code": "ATW30",
-            "size_mm": "630 x 420 x 420",
+            "size_mm": "630x420x420",
             "delivery": null,
             "size_inch": null,
-            "price": "15.54",
+            "price": "16.05",
             "packet_size": "5",
             "price_range": {
-                "1-9": "91.39",
-                "10-24": "91.39",
-                "25+": "91.39"
+                "1-9": "94.39",
+                "10-24": "94.39",
+                "25+": "94.39"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "381": {
             "code": "ATW35",
-            "size_mm": "660 x 400 x 510",
+            "size_mm": "660x400x510",
             "delivery": null,
             "size_inch": null,
-            "price": "14.45",
+            "price": "15.86",
             "packet_size": "5",
             "price_range": {
-                "1-9": "84.99",
-                "10-24": "84.99",
-                "25+": "84.99"
+                "1-9": "93.29",
+                "10-24": "93.29",
+                "25+": "93.29"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "382": {
             "code": "ATW40",
-            "size_mm": "670 x 540 x 540",
+            "size_mm": "670x540x540",
             "delivery": null,
             "size_inch": null,
-            "price": "19.51",
+            "price": "22.18",
             "packet_size": "5",
             "price_range": {
-                "1-9": "114.79",
-                "10-24": "114.79",
-                "25+": "114.79"
+                "1-9": "130.45",
+                "10-24": "130.45",
+                "25+": "130.45"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "383": {
             "code": "ATW43",
-            "size_mm": "725 x 450 x 550",
+            "size_mm": "725x450x550",
             "delivery": null,
             "size_inch": null,
-            "price": "14.67",
+            "price": "16.69",
             "packet_size": "5",
             "price_range": {
-                "1-9": "86.29",
-                "10-24": "86.29",
-                "25+": "86.29"
+                "1-9": "98.19",
+                "10-24": "98.19",
+                "25+": "98.19"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "384": {
             "code": "ATW50",
-            "size_mm": "770 x 570 x 450",
+            "size_mm": "770x570x450",
             "delivery": null,
             "size_inch": null,
-            "price": "19.50",
+            "price": "22.01",
             "packet_size": "5",
             "price_range": {
-                "1-9": "114.69",
-                "10-24": "114.69",
-                "25+": "114.69"
+                "1-9": "129.45",
+                "10-24": "129.45",
+                "25+": "129.45"
             },
             "page_url": "https://www.davpack.co.uk/cardboard-boxes/standard-cardboard-boxes/brown-tw.htm"
         },
         "385": {
             "code": "ADW010",
-            "size_mm": "152 x 152 x 152",
+            "size_mm": "152x152x152",
             "delivery": "1-3 Days",
-            "size_inch": "6 x 6 x 6",
+            "size_inch": "6x6x6",
             "price": "0.53",
             "packet_size": "15",
             "price_range": {
@@ -6078,9 +6078,9 @@
         },
         "386": {
             "code": "ASW198",
-            "size_mm": "350 x 250 x 200",
+            "size_mm": "350x250x200",
             "delivery": "1-3 Days",
-            "size_inch": "14 x 10 x 8",
+            "size_inch": "14x10x8",
             "price": "0.97",
             "packet_size": "25",
             "price_range": {
@@ -6094,9 +6094,9 @@
         },
         "387": {
             "code": "ASW108",
-            "size_mm": "400 x 270 x 200",
+            "size_mm": "400x270x200",
             "delivery": "4-7 Days",
-            "size_inch": "15.7 x 10.6 x 7.9",
+            "size_inch": "15.7x10.6x7.9",
             "price": "1.24",
             "packet_size": "25",
             "price_range": {
@@ -6110,9 +6110,9 @@
         },
         "388": {
             "code": "ADW117",
-            "size_mm": "484 x 484 x 264",
+            "size_mm": "484x484x264",
             "delivery": "4-7 Days",
-            "size_inch": "19.1 x 19.1 x 10.4",
+            "size_inch": "19.1x19.1x10.4",
             "price": "3.93",
             "packet_size": "10",
             "price_range": {
@@ -6126,9 +6126,9 @@
         },
         "389": {
             "code": "ASW203",
-            "size_mm": "550 x 450 x 350",
+            "size_mm": "550x450x350",
             "delivery": "4-7 Days",
-            "size_inch": "22 x 18 x 14",
+            "size_inch": "22x18x14",
             "price": "2.18",
             "packet_size": "25",
             "price_range": {
@@ -6142,9 +6142,9 @@
         },
         "390": {
             "code": "CADW100",
-            "size_mm": "540 x 350 x 150",
+            "size_mm": "540x350x150",
             "delivery": "4-7 Days",
-            "size_inch": "21.6 x 14 x 6",
+            "size_inch": "21.6x14x6",
             "price": "2.33",
             "packet_size": "10",
             "price_range": {
@@ -6158,9 +6158,9 @@
         },
         "391": {
             "code": "ADW140",
-            "size_mm": "800 x 800 x 800",
+            "size_mm": "800x800x800",
             "delivery": "1-3 Days",
-            "size_inch": "32 x 32 x 32",
+            "size_inch": "32x32x32",
             "price": "13.80",
             "packet_size": "5",
             "price_range": {
