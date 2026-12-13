@@ -3,7 +3,7 @@ from tinydb import TinyDB, Query
 from functions import *
 
 base_url = "https://www.davpack.co.uk/"
-db = TinyDB("db/boxes_db.json")
+db = TinyDB("db/davpack_db.json")
 Box = Query()
 boxes_db_table = db.table("boxes")
 
