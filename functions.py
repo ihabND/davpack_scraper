@@ -54,18 +54,25 @@ def get_table(products_link):
 
 def convert_pallet_price_to_single_box(price, packet_size):
     try:
-        return str(round(float(price) / packet_size, 2))
-    except Exception as e :
-        print(e)
+        return str(round(float(price) / int(packet_size), 2))
+    except ValueError:
+        return None
 
 def get_price_ranges(table):
     prices = table.find_all("div", {"class" : "vc"})
+    packet_sizes = get_column_from_table(table, {"class": "UnitDesc_Code"})
     price_groups = []
     price_groups_dict = []
-    for price in prices:
+    
+    for row_index, price in enumerate(prices):
         price_group = price.find_all("div")
         price_group = [temp.text.strip() for temp in price_group]
-        price_group_converted = [convert_pallet_price_to_single_box(price, packet_size) for price in price_group]
+        packet_size = packet_sizes[row_index]
+
+        price_group_converted = [
+            convert_pallet_price_to_single_box(single_price, packet_size)
+            for single_price in price_group
+        ]
         price_groups.append(price_group_converted)
 
     spans = table.find_all("span", {"class" : "pvgh"})
