@@ -1,5 +1,6 @@
 import json
 import re
+from uuid import uuid4
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -102,11 +103,12 @@ def create_box(box_info, page_link):
             box_packet_size = info       
 
     box = {
+        "id": str(uuid4()),
         "code": box_code,
         "size_mm": box_size_mm,
         "delivery": box_delivery,
-        "size_inch": size_inch,
-        "price": box_price,
+        #"size_inch": size_inch,
+        #"price": box_price,
         "packet_size": box_packet_size,
         "price_range": box_info[6],
         "page_url": page_link
