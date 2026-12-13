@@ -52,6 +52,38 @@ def get_table(products_link):
     table = product_table_content.find("div", {"id": "ListBtm"})
     return table
 
+def convert_pallet_price_to_single_box(price, packet_size):
+    try:
+        return str(round(float(price) / packet_size, 2))
+    except Exception as e :
+        print(e)
+
+def get_price_ranges(table):
+    prices = table.find_all("div", {"class" : "vc"})
+    price_groups = []
+    price_groups_dict = []
+    for price in prices:
+        price_group = price.find_all("div")
+        price_group = [temp.text.strip() for temp in price_group]
+        price_group_converted = [convert_pallet_price_to_single_box(price, packet_size) for price in price_group]
+        price_groups.append(price_group_converted)
+
+    spans = table.find_all("span", {"class" : "pvgh"})
+    spans = [temp.text.strip() for temp in spans]
+
+    for price_group in price_groups:
+        if len(price_group) == 1:
+            new_price_group = dict()
+            for span in spans:
+                new_price_group[span] = price_group[0]  
+        else:
+            new_price_group = dict()
+            zipped_data = list(zip(spans, price_group))
+            for data_pair in zipped_data:
+                new_price_group[data_pair[0]] = data_pair[1]
+        price_groups_dict.append(new_price_group)
+    price_groups_dict = price_groups_dict
+    return price_groups_dict
 
 def parse_from_table(
     table,
@@ -120,30 +152,3 @@ def get_column_from_table(table, selector):
     column_data = table.find_all("div", selector)
     column_data = [code.span.text for code in column_data]
     return column_data
-
-
-def get_price_ranges(table):
-    prices = table.find_all("div", {"class" : "vc"})
-    price_groups = []
-    price_groups_dict = []
-    for price in prices:
-        price_group = price.find_all("div")
-        price_group = [temp.text.strip() for temp in price_group]
-        price_groups.append(price_group)
-
-    spans = table.find_all("span", {"class" : "pvgh"})
-    spans = [temp.text.strip() for temp in spans]
-
-    for price_group in price_groups:
-        if len(price_group) == 1:
-            new_price_group = dict()
-            for span in spans:
-                new_price_group[span] = price_group[0]  
-        else:
-            new_price_group = dict()
-            zipped_data = list(zip(spans, price_group))
-            for data_pair in zipped_data:
-                new_price_group[data_pair[0]] = data_pair[1]
-        price_groups_dict.append(new_price_group)
-    price_groups_dict = price_groups_dict
-    return price_groups_dict
