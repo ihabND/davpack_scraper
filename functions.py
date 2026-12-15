@@ -54,7 +54,7 @@ def get_table(products_link):
 
 def convert_pallet_price_to_single_box(price, packet_size):
     try:
-        return str(round(float(price) / int(packet_size), 2))
+        return str(round(float(price) / int(packet_size), 3))
     except ValueError:
         return None
 
